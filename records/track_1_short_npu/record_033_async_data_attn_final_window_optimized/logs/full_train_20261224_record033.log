@@ -1,0 +1,1887 @@
+/mnt/model/NN_Training/250010186/miniconda3/envs/nanogpt_npu/lib/python3.10/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC1 owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/mnt/model/NN_Training/250010186/miniconda3/envs/nanogpt_npu/lib/python3.10/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC1/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/mnt/model/NN_Training/250010186/miniconda3/envs/nanogpt_npu/lib/python3.10/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC1 owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/mnt/model/NN_Training/250010186/miniconda3/envs/nanogpt_npu/lib/python3.10/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC1/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/mnt/model/NN_Training/250010186/miniconda3/envs/nanogpt_npu/lib/python3.10/runpy.py:126: RuntimeWarning: 'torch.distributed.run' found in sys.modules after import of package 'torch.distributed', but prior to execution of 'torch.distributed.run'; this may result in unpredictable behaviour
+  warn(RuntimeWarning(msg))
+
+*****************************************
+Setting OMP_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed. 
+*****************************************
+/mnt/model/NN_Training/250010186/miniconda3/envs/nanogpt_npu/lib/python3.10/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC1 owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/mnt/model/NN_Training/250010186/miniconda3/envs/nanogpt_npu/lib/python3.10/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC1 owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/mnt/model/NN_Training/250010186/miniconda3/envs/nanogpt_npu/lib/python3.10/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC1/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/mnt/model/NN_Training/250010186/miniconda3/envs/nanogpt_npu/lib/python3.10/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC1/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/mnt/model/NN_Training/250010186/miniconda3/envs/nanogpt_npu/lib/python3.10/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC1 owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/mnt/model/NN_Training/250010186/miniconda3/envs/nanogpt_npu/lib/python3.10/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC1/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/mnt/model/NN_Training/250010186/miniconda3/envs/nanogpt_npu/lib/python3.10/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC1 owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/mnt/model/NN_Training/250010186/miniconda3/envs/nanogpt_npu/lib/python3.10/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC1 owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/mnt/model/NN_Training/250010186/miniconda3/envs/nanogpt_npu/lib/python3.10/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC1/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/mnt/model/NN_Training/250010186/miniconda3/envs/nanogpt_npu/lib/python3.10/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC1/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/mnt/model/NN_Training/250010186/miniconda3/envs/nanogpt_npu/lib/python3.10/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC1 owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/mnt/model/NN_Training/250010186/miniconda3/envs/nanogpt_npu/lib/python3.10/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC1 owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/mnt/model/NN_Training/250010186/miniconda3/envs/nanogpt_npu/lib/python3.10/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC1/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/mnt/model/NN_Training/250010186/miniconda3/envs/nanogpt_npu/lib/python3.10/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC1/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/mnt/model/NN_Training/250010186/miniconda3/envs/nanogpt_npu/lib/python3.10/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC1 owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/mnt/model/NN_Training/250010186/miniconda3/envs/nanogpt_npu/lib/python3.10/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC1/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/mnt/model/NN_Training/250010186/miniconda3/envs/nanogpt_npu/lib/python3.10/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC1 owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/mnt/model/NN_Training/250010186/miniconda3/envs/nanogpt_npu/lib/python3.10/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC1/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/mnt/model/NN_Training/250010186/miniconda3/envs/nanogpt_npu/lib/python3.10/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC1 owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/mnt/model/NN_Training/250010186/miniconda3/envs/nanogpt_npu/lib/python3.10/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC1/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/mnt/model/NN_Training/250010186/miniconda3/envs/nanogpt_npu/lib/python3.10/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC1 owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/mnt/model/NN_Training/250010186/miniconda3/envs/nanogpt_npu/lib/python3.10/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC1/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/mnt/model/NN_Training/250010186/miniconda3/envs/nanogpt_npu/lib/python3.10/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC1 owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/mnt/model/NN_Training/250010186/miniconda3/envs/nanogpt_npu/lib/python3.10/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC1/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/mnt/model/NN_Training/250010186/miniconda3/envs/nanogpt_npu/lib/python3.10/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC1 owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/mnt/model/NN_Training/250010186/miniconda3/envs/nanogpt_npu/lib/python3.10/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC1/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/mnt/model/NN_Training/250010186/miniconda3/envs/nanogpt_npu/lib/python3.10/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC1 owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/mnt/model/NN_Training/250010186/miniconda3/envs/nanogpt_npu/lib/python3.10/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC1 owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/mnt/model/NN_Training/250010186/miniconda3/envs/nanogpt_npu/lib/python3.10/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC1/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/mnt/model/NN_Training/250010186/miniconda3/envs/nanogpt_npu/lib/python3.10/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC1/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/mnt/model/NN_Training/250010186/miniconda3/envs/nanogpt_npu/lib/python3.10/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC1 owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/mnt/model/NN_Training/250010186/miniconda3/envs/nanogpt_npu/lib/python3.10/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC1/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/mnt/model/NN_Training/250010186/miniconda3/envs/nanogpt_npu/lib/python3.10/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC1 owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/mnt/model/NN_Training/250010186/miniconda3/envs/nanogpt_npu/lib/python3.10/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC1 owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/mnt/model/NN_Training/250010186/miniconda3/envs/nanogpt_npu/lib/python3.10/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC1/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/mnt/model/NN_Training/250010186/miniconda3/envs/nanogpt_npu/lib/python3.10/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC1/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/mnt/model/NN_Training/250010186/miniconda3/envs/nanogpt_npu/lib/python3.10/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC1 owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/mnt/model/NN_Training/250010186/miniconda3/envs/nanogpt_npu/lib/python3.10/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC1/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/mnt/model/NN_Training/250010186/miniconda3/envs/nanogpt_npu/lib/python3.10/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC1 owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/mnt/model/NN_Training/250010186/miniconda3/envs/nanogpt_npu/lib/python3.10/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC1/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/mnt/model/NN_Training/250010186/miniconda3/envs/nanogpt_npu/lib/python3.10/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC1 owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/mnt/model/NN_Training/250010186/miniconda3/envs/nanogpt_npu/lib/python3.10/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC1/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/mnt/model/NN_Training/250010186/miniconda3/envs/nanogpt_npu/lib/python3.10/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC1 owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/mnt/model/NN_Training/250010186/miniconda3/envs/nanogpt_npu/lib/python3.10/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC1/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/mnt/model/NN_Training/250010186/miniconda3/envs/nanogpt_npu/lib/python3.10/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC1 owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/mnt/model/NN_Training/250010186/miniconda3/envs/nanogpt_npu/lib/python3.10/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC1/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/mnt/model/NN_Training/250010186/miniconda3/envs/nanogpt_npu/lib/python3.10/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC1 owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/mnt/model/NN_Training/250010186/miniconda3/envs/nanogpt_npu/lib/python3.10/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC1/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/mnt/model/NN_Training/250010186/miniconda3/envs/nanogpt_npu/lib/python3.10/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC1 owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/mnt/model/NN_Training/250010186/miniconda3/envs/nanogpt_npu/lib/python3.10/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC1/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/mnt/model/NN_Training/250010186/miniconda3/envs/nanogpt_npu/lib/python3.10/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC1 owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/mnt/model/NN_Training/250010186/miniconda3/envs/nanogpt_npu/lib/python3.10/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC1/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/mnt/model/NN_Training/250010186/miniconda3/envs/nanogpt_npu/lib/python3.10/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC1 owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/mnt/model/NN_Training/250010186/miniconda3/envs/nanogpt_npu/lib/python3.10/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC1/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/mnt/model/NN_Training/250010186/miniconda3/envs/nanogpt_npu/lib/python3.10/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC1 owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/mnt/model/NN_Training/250010186/miniconda3/envs/nanogpt_npu/lib/python3.10/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC1/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/mnt/model/NN_Training/250010186/miniconda3/envs/nanogpt_npu/lib/python3.10/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC1 owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/mnt/model/NN_Training/250010186/miniconda3/envs/nanogpt_npu/lib/python3.10/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC1/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/mnt/model/NN_Training/250010186/miniconda3/envs/nanogpt_npu/lib/python3.10/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC1 owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/mnt/model/NN_Training/250010186/miniconda3/envs/nanogpt_npu/lib/python3.10/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC1/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/mnt/model/NN_Training/250010186/miniconda3/envs/nanogpt_npu/lib/python3.10/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC1 owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/mnt/model/NN_Training/250010186/miniconda3/envs/nanogpt_npu/lib/python3.10/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC1/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/mnt/model/NN_Training/250010186/miniconda3/envs/nanogpt_npu/lib/python3.10/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC1 owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/mnt/model/NN_Training/250010186/miniconda3/envs/nanogpt_npu/lib/python3.10/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/ascend-toolkit/8.3.RC1/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/mnt/model/NN_Training/250010186/miniconda3/envs/nanogpt_npu/lib/python3.10/site-packages/torch/autograd/__init__.py:221: UserWarning: Cannot create tensor with interal format while allow_internel_format=False, tensor will be created with base format. (Triggered internally at build/CMakeFiles/torch_npu.dir/compiler_depend.ts:338.)
+  torch.ones_like(out, memory_format=torch.preserve_format)
+/mnt/model/NN_Training/250010186/miniconda3/envs/nanogpt_npu/lib/python3.10/site-packages/torch/autograd/__init__.py:221: UserWarning: Cannot create tensor with interal format while allow_internel_format=False, tensor will be created with base format. (Triggered internally at build/CMakeFiles/torch_npu.dir/compiler_depend.ts:338.)
+  torch.ones_like(out, memory_format=torch.preserve_format)
+/mnt/model/NN_Training/250010186/miniconda3/envs/nanogpt_npu/lib/python3.10/site-packages/torch/autograd/__init__.py:221: UserWarning: Cannot create tensor with interal format while allow_internel_format=False, tensor will be created with base format. (Triggered internally at build/CMakeFiles/torch_npu.dir/compiler_depend.ts:338.)
+  torch.ones_like(out, memory_format=torch.preserve_format)
+/mnt/model/NN_Training/250010186/miniconda3/envs/nanogpt_npu/lib/python3.10/site-packages/torch/autograd/__init__.py:221: UserWarning: Cannot create tensor with interal format while allow_internel_format=False, tensor will be created with base format. (Triggered internally at build/CMakeFiles/torch_npu.dir/compiler_depend.ts:338.)
+  torch.ones_like(out, memory_format=torch.preserve_format)
+/mnt/model/NN_Training/250010186/miniconda3/envs/nanogpt_npu/lib/python3.10/site-packages/torch/autograd/__init__.py:221: UserWarning: Cannot create tensor with interal format while allow_internel_format=False, tensor will be created with base format. (Triggered internally at build/CMakeFiles/torch_npu.dir/compiler_depend.ts:338.)
+  torch.ones_like(out, memory_format=torch.preserve_format)
+/mnt/model/NN_Training/250010186/miniconda3/envs/nanogpt_npu/lib/python3.10/site-packages/torch/autograd/__init__.py:221: UserWarning: Cannot create tensor with interal format while allow_internel_format=False, tensor will be created with base format. (Triggered internally at build/CMakeFiles/torch_npu.dir/compiler_depend.ts:338.)
+  torch.ones_like(out, memory_format=torch.preserve_format)
+/mnt/model/NN_Training/250010186/miniconda3/envs/nanogpt_npu/lib/python3.10/site-packages/torch/autograd/__init__.py:221: UserWarning: Cannot create tensor with interal format while allow_internel_format=False, tensor will be created with base format. (Triggered internally at build/CMakeFiles/torch_npu.dir/compiler_depend.ts:338.)
+  torch.ones_like(out, memory_format=torch.preserve_format)
+/mnt/model/NN_Training/250010186/miniconda3/envs/nanogpt_npu/lib/python3.10/site-packages/torch/autograd/__init__.py:221: UserWarning: Cannot create tensor with interal format while allow_internel_format=False, tensor will be created with base format. (Triggered internally at build/CMakeFiles/torch_npu.dir/compiler_depend.ts:338.)
+  torch.ones_like(out, memory_format=torch.preserve_format)
+/mnt/model/NN_Training/250010186/miniconda3/envs/nanogpt_npu/lib/python3.10/site-packages/torch/autograd/__init__.py:221: UserWarning: Cannot create tensor with interal format while allow_internel_format=False, tensor will be created with base format. (Triggered internally at build/CMakeFiles/torch_npu.dir/compiler_depend.ts:338.)
+  torch.ones_like(out, memory_format=torch.preserve_format)
+/mnt/model/NN_Training/250010186/miniconda3/envs/nanogpt_npu/lib/python3.10/site-packages/torch/autograd/__init__.py:221: UserWarning: Cannot create tensor with interal format while allow_internel_format=False, tensor will be created with base format. (Triggered internally at build/CMakeFiles/torch_npu.dir/compiler_depend.ts:338.)
+  torch.ones_like(out, memory_format=torch.preserve_format)
+/mnt/model/NN_Training/250010186/miniconda3/envs/nanogpt_npu/lib/python3.10/site-packages/torch/autograd/__init__.py:221: UserWarning: Cannot create tensor with interal format while allow_internel_format=False, tensor will be created with base format. (Triggered internally at build/CMakeFiles/torch_npu.dir/compiler_depend.ts:338.)
+  torch.ones_like(out, memory_format=torch.preserve_format)
+/mnt/model/NN_Training/250010186/miniconda3/envs/nanogpt_npu/lib/python3.10/site-packages/torch/autograd/__init__.py:221: UserWarning: Cannot create tensor with interal format while allow_internel_format=False, tensor will be created with base format. (Triggered internally at build/CMakeFiles/torch_npu.dir/compiler_depend.ts:338.)
+  torch.ones_like(out, memory_format=torch.preserve_format)
+/mnt/model/NN_Training/250010186/miniconda3/envs/nanogpt_npu/lib/python3.10/site-packages/torch/autograd/__init__.py:221: UserWarning: Cannot create tensor with interal format while allow_internel_format=False, tensor will be created with base format. (Triggered internally at build/CMakeFiles/torch_npu.dir/compiler_depend.ts:338.)
+  torch.ones_like(out, memory_format=torch.preserve_format)
+/mnt/model/NN_Training/250010186/miniconda3/envs/nanogpt_npu/lib/python3.10/site-packages/torch/autograd/__init__.py:221: UserWarning: Cannot create tensor with interal format while allow_internel_format=False, tensor will be created with base format. (Triggered internally at build/CMakeFiles/torch_npu.dir/compiler_depend.ts:338.)
+  torch.ones_like(out, memory_format=torch.preserve_format)
+/mnt/model/NN_Training/250010186/miniconda3/envs/nanogpt_npu/lib/python3.10/site-packages/torch/distributed/distributed_c10d.py:4631: UserWarning: No device id is provided via `init_process_group` or `barrier `. Using the current device set by the user. 
+  warnings.warn(  # warn only once
+/mnt/model/NN_Training/250010186/miniconda3/envs/nanogpt_npu/lib/python3.10/site-packages/torch/autograd/__init__.py:221: UserWarning: Cannot create tensor with interal format while allow_internel_format=False, tensor will be created with base format. (Triggered internally at build/CMakeFiles/torch_npu.dir/compiler_depend.ts:338.)
+  torch.ones_like(out, memory_format=torch.preserve_format)
+/mnt/model/NN_Training/250010186/miniconda3/envs/nanogpt_npu/lib/python3.10/site-packages/torch/autograd/__init__.py:221: UserWarning: Cannot create tensor with interal format while allow_internel_format=False, tensor will be created with base format. (Triggered internally at build/CMakeFiles/torch_npu.dir/compiler_depend.ts:338.)
+  torch.ones_like(out, memory_format=torch.preserve_format)
+/mnt/model/NN_Training/250010186/miniconda3/envs/nanogpt_npu/lib/python3.10/site-packages/torch/distributed/distributed_c10d.py:4631: UserWarning: No device id is provided via `init_process_group` or `barrier `. Using the current device set by the user. 
+  warnings.warn(  # warn only once
+/mnt/model/NN_Training/250010186/miniconda3/envs/nanogpt_npu/lib/python3.10/site-packages/torch/distributed/distributed_c10d.py:4631: UserWarning: No device id is provided via `init_process_group` or `barrier `. Using the current device set by the user. 
+  warnings.warn(  # warn only once
+/mnt/model/NN_Training/250010186/miniconda3/envs/nanogpt_npu/lib/python3.10/site-packages/torch/distributed/distributed_c10d.py:4631: UserWarning: No device id is provided via `init_process_group` or `barrier `. Using the current device set by the user. 
+  warnings.warn(  # warn only once
+/mnt/model/NN_Training/250010186/miniconda3/envs/nanogpt_npu/lib/python3.10/site-packages/torch/distributed/distributed_c10d.py:4631: UserWarning: No device id is provided via `init_process_group` or `barrier `. Using the current device set by the user. 
+  warnings.warn(  # warn only once
+/mnt/model/NN_Training/250010186/miniconda3/envs/nanogpt_npu/lib/python3.10/site-packages/torch/distributed/distributed_c10d.py:4631: UserWarning: No device id is provided via `init_process_group` or `barrier `. Using the current device set by the user. 
+  warnings.warn(  # warn only once
+/mnt/model/NN_Training/250010186/miniconda3/envs/nanogpt_npu/lib/python3.10/site-packages/torch/distributed/distributed_c10d.py:4631: UserWarning: No device id is provided via `init_process_group` or `barrier `. Using the current device set by the user. 
+  warnings.warn(  # warn only once
+/mnt/model/NN_Training/250010186/miniconda3/envs/nanogpt_npu/lib/python3.10/site-packages/torch/distributed/distributed_c10d.py:4631: UserWarning: No device id is provided via `init_process_group` or `barrier `. Using the current device set by the user. 
+  warnings.warn(  # warn only once
+/mnt/model/NN_Training/250010186/miniconda3/envs/nanogpt_npu/lib/python3.10/site-packages/torch/distributed/distributed_c10d.py:4631: UserWarning: No device id is provided via `init_process_group` or `barrier `. Using the current device set by the user. 
+  warnings.warn(  # warn only once
+/mnt/model/NN_Training/250010186/miniconda3/envs/nanogpt_npu/lib/python3.10/site-packages/torch/distributed/distributed_c10d.py:4631: UserWarning: No device id is provided via `init_process_group` or `barrier `. Using the current device set by the user. 
+  warnings.warn(  # warn only once
+/mnt/model/NN_Training/250010186/miniconda3/envs/nanogpt_npu/lib/python3.10/site-packages/torch/distributed/distributed_c10d.py:4631: UserWarning: No device id is provided via `init_process_group` or `barrier `. Using the current device set by the user. 
+  warnings.warn(  # warn only once
+/mnt/model/NN_Training/250010186/miniconda3/envs/nanogpt_npu/lib/python3.10/site-packages/torch/distributed/distributed_c10d.py:4631: UserWarning: No device id is provided via `init_process_group` or `barrier `. Using the current device set by the user. 
+  warnings.warn(  # warn only once
+/mnt/model/NN_Training/250010186/miniconda3/envs/nanogpt_npu/lib/python3.10/site-packages/torch/distributed/distributed_c10d.py:4631: UserWarning: No device id is provided via `init_process_group` or `barrier `. Using the current device set by the user. 
+  warnings.warn(  # warn only once
+/mnt/model/NN_Training/250010186/miniconda3/envs/nanogpt_npu/lib/python3.10/site-packages/torch/distributed/distributed_c10d.py:4631: UserWarning: No device id is provided via `init_process_group` or `barrier `. Using the current device set by the user. 
+  warnings.warn(  # warn only once
+/mnt/model/NN_Training/250010186/miniconda3/envs/nanogpt_npu/lib/python3.10/site-packages/torch/distributed/distributed_c10d.py:4631: UserWarning: No device id is provided via `init_process_group` or `barrier `. Using the current device set by the user. 
+  warnings.warn(  # warn only once
+/mnt/model/NN_Training/250010186/miniconda3/envs/nanogpt_npu/lib/python3.10/site-packages/torch/distributed/distributed_c10d.py:4631: UserWarning: No device id is provided via `init_process_group` or `barrier `. Using the current device set by the user. 
+  warnings.warn(  # warn only once
+logs/613fe724-7c39-46a1-b56a-76bcceed00c3
+/mnt/model/NN_Training/250010186/miniconda3/envs/nanogpt_npu/lib/python3.10/site-packages/torch_npu/utils/storage.py:89: UserWarning: TypedStorage is deprecated. It will be removed in the future and UntypedStorage will be the only storage class. This should only matter to you if you are using storages directly.  To access UntypedStorage directly, use tensor.untyped_storage() instead of tensor.storage()
+  if self.device.type != 'cpu':
+step:0/1660 val_loss:10.8258 train_time:0ms step_avg:0.14ms
+step:1/1660 train_time:875ms step_avg:875.26ms
+step:2/1660 train_time:954ms step_avg:477.20ms
+step:3/1660 train_time:1291ms step_avg:430.28ms
+step:4/1660 train_time:1640ms step_avg:410.04ms
+step:5/1660 train_time:1999ms step_avg:399.88ms
+step:6/1660 train_time:2346ms step_avg:391.04ms
+step:7/1660 train_time:2691ms step_avg:384.40ms
+step:8/1660 train_time:3046ms step_avg:380.74ms
+step:9/1660 train_time:3401ms step_avg:377.85ms
+step:10/1660 train_time:3745ms step_avg:374.46ms
+step:11/1660 train_time:4100ms step_avg:372.72ms
+step:12/1660 train_time:4448ms step_avg:370.67ms
+step:13/1660 train_time:4802ms step_avg:369.35ms
+step:14/1660 train_time:5150ms step_avg:367.85ms
+step:15/1660 train_time:5520ms step_avg:367.98ms
+step:16/1660 train_time:5856ms step_avg:365.98ms
+step:17/1660 train_time:6206ms step_avg:365.07ms
+step:18/1660 train_time:6558ms step_avg:364.31ms
+step:19/1660 train_time:6909ms step_avg:363.64ms
+step:20/1660 train_time:7258ms step_avg:362.90ms
+step:21/1660 train_time:7608ms step_avg:362.28ms
+step:22/1660 train_time:7965ms step_avg:362.03ms
+step:23/1660 train_time:8314ms step_avg:361.46ms
+step:24/1660 train_time:8663ms step_avg:360.95ms
+step:25/1660 train_time:9019ms step_avg:360.76ms
+step:26/1660 train_time:9371ms step_avg:360.42ms
+step:27/1660 train_time:9723ms step_avg:360.12ms
+step:28/1660 train_time:10071ms step_avg:359.70ms
+step:29/1660 train_time:10429ms step_avg:359.61ms
+step:30/1660 train_time:10780ms step_avg:359.34ms
+step:31/1660 train_time:11129ms step_avg:359.02ms
+step:32/1660 train_time:11487ms step_avg:358.97ms
+step:33/1660 train_time:11833ms step_avg:358.58ms
+step:34/1660 train_time:12183ms step_avg:358.32ms
+step:35/1660 train_time:12536ms step_avg:358.17ms
+step:36/1660 train_time:12886ms step_avg:357.95ms
+step:37/1660 train_time:13239ms step_avg:357.82ms
+step:38/1660 train_time:13593ms step_avg:357.72ms
+step:39/1660 train_time:13939ms step_avg:357.41ms
+step:40/1660 train_time:14298ms step_avg:357.44ms
+step:41/1660 train_time:14644ms step_avg:357.17ms
+step:42/1660 train_time:14997ms step_avg:357.07ms
+step:43/1660 train_time:15353ms step_avg:357.06ms
+step:44/1660 train_time:15703ms step_avg:356.89ms
+step:45/1660 train_time:16053ms step_avg:356.74ms
+step:46/1660 train_time:16406ms step_avg:356.66ms
+step:47/1660 train_time:16758ms step_avg:356.55ms
+step:48/1660 train_time:17111ms step_avg:356.47ms
+step:49/1660 train_time:17466ms step_avg:356.45ms
+step:50/1660 train_time:17817ms step_avg:356.34ms
+step:51/1660 train_time:18174ms step_avg:356.36ms
+step:52/1660 train_time:18528ms step_avg:356.32ms
+step:53/1660 train_time:18880ms step_avg:356.22ms
+step:54/1660 train_time:19232ms step_avg:356.15ms
+step:55/1660 train_time:19583ms step_avg:356.06ms
+step:56/1660 train_time:19936ms step_avg:355.99ms
+step:57/1660 train_time:20290ms step_avg:355.97ms
+step:58/1660 train_time:20642ms step_avg:355.89ms
+step:59/1660 train_time:20992ms step_avg:355.80ms
+step:60/1660 train_time:21347ms step_avg:355.79ms
+step:61/1660 train_time:21699ms step_avg:355.73ms
+step:62/1660 train_time:22051ms step_avg:355.67ms
+step:63/1660 train_time:22400ms step_avg:355.56ms
+step:64/1660 train_time:22753ms step_avg:355.51ms
+step:65/1660 train_time:23104ms step_avg:355.44ms
+step:66/1660 train_time:23476ms step_avg:355.69ms
+step:67/1660 train_time:23828ms step_avg:355.64ms
+step:68/1660 train_time:24163ms step_avg:355.33ms
+step:69/1660 train_time:24516ms step_avg:355.30ms
+step:70/1660 train_time:24864ms step_avg:355.21ms
+step:71/1660 train_time:25222ms step_avg:355.24ms
+step:72/1660 train_time:25570ms step_avg:355.14ms
+step:73/1660 train_time:25918ms step_avg:355.05ms
+step:74/1660 train_time:26270ms step_avg:355.00ms
+step:75/1660 train_time:26620ms step_avg:354.93ms
+step:76/1660 train_time:26972ms step_avg:354.89ms
+step:77/1660 train_time:27322ms step_avg:354.83ms
+step:78/1660 train_time:27677ms step_avg:354.83ms
+step:79/1660 train_time:28028ms step_avg:354.78ms
+step:80/1660 train_time:28383ms step_avg:354.78ms
+step:81/1660 train_time:28734ms step_avg:354.74ms
+step:82/1660 train_time:29085ms step_avg:354.69ms
+step:83/1660 train_time:29441ms step_avg:354.71ms
+step:84/1660 train_time:29789ms step_avg:354.64ms
+step:85/1660 train_time:30141ms step_avg:354.60ms
+step:86/1660 train_time:30492ms step_avg:354.56ms
+step:87/1660 train_time:30846ms step_avg:354.55ms
+step:88/1660 train_time:31202ms step_avg:354.57ms
+step:89/1660 train_time:31545ms step_avg:354.44ms
+step:90/1660 train_time:31896ms step_avg:354.40ms
+step:91/1660 train_time:32247ms step_avg:354.36ms
+step:92/1660 train_time:32599ms step_avg:354.34ms
+step:93/1660 train_time:32954ms step_avg:354.34ms
+step:94/1660 train_time:33301ms step_avg:354.26ms
+step:95/1660 train_time:33652ms step_avg:354.23ms
+step:96/1660 train_time:34005ms step_avg:354.22ms
+step:97/1660 train_time:34357ms step_avg:354.20ms
+step:98/1660 train_time:34706ms step_avg:354.14ms
+step:99/1660 train_time:35058ms step_avg:354.12ms
+step:100/1660 train_time:35420ms step_avg:354.20ms
+step:101/1660 train_time:35764ms step_avg:354.09ms
+step:102/1660 train_time:36116ms step_avg:354.07ms
+step:103/1660 train_time:36480ms step_avg:354.18ms
+step:104/1660 train_time:36817ms step_avg:354.01ms
+step:105/1660 train_time:37168ms step_avg:353.98ms
+step:106/1660 train_time:37519ms step_avg:353.95ms
+step:107/1660 train_time:37873ms step_avg:353.95ms
+step:108/1660 train_time:38226ms step_avg:353.95ms
+step:109/1660 train_time:38575ms step_avg:353.90ms
+step:110/1660 train_time:38927ms step_avg:353.88ms
+step:111/1660 train_time:39279ms step_avg:353.86ms
+step:112/1660 train_time:39628ms step_avg:353.82ms
+step:113/1660 train_time:39979ms step_avg:353.80ms
+step:114/1660 train_time:40333ms step_avg:353.80ms
+step:115/1660 train_time:40680ms step_avg:353.74ms
+step:116/1660 train_time:41031ms step_avg:353.71ms
+step:117/1660 train_time:41384ms step_avg:353.71ms
+step:118/1660 train_time:41734ms step_avg:353.67ms
+step:119/1660 train_time:42092ms step_avg:353.71ms
+step:120/1660 train_time:42440ms step_avg:353.67ms
+step:121/1660 train_time:42792ms step_avg:353.65ms
+step:122/1660 train_time:43155ms step_avg:353.73ms
+step:123/1660 train_time:43503ms step_avg:353.68ms
+step:124/1660 train_time:43843ms step_avg:353.57ms
+step:125/1660 train_time:44196ms step_avg:353.57ms
+step:125/1660 val_loss:4.3085 train_time:44495ms step_avg:355.96ms
+step:126/1660 train_time:44784ms step_avg:355.43ms
+step:127/1660 train_time:45074ms step_avg:354.91ms
+step:128/1660 train_time:45423ms step_avg:354.87ms
+step:129/1660 train_time:45780ms step_avg:354.88ms
+step:130/1660 train_time:46131ms step_avg:354.85ms
+step:131/1660 train_time:46482ms step_avg:354.83ms
+step:132/1660 train_time:46830ms step_avg:354.77ms
+step:133/1660 train_time:47181ms step_avg:354.75ms
+step:134/1660 train_time:47552ms step_avg:354.86ms
+step:135/1660 train_time:47900ms step_avg:354.82ms
+step:136/1660 train_time:48252ms step_avg:354.80ms
+step:137/1660 train_time:48586ms step_avg:354.64ms
+step:138/1660 train_time:48938ms step_avg:354.62ms
+step:139/1660 train_time:49287ms step_avg:354.58ms
+step:140/1660 train_time:49640ms step_avg:354.57ms
+step:141/1660 train_time:49992ms step_avg:354.55ms
+step:142/1660 train_time:50343ms step_avg:354.53ms
+step:143/1660 train_time:50693ms step_avg:354.49ms
+step:144/1660 train_time:51041ms step_avg:354.45ms
+step:145/1660 train_time:51394ms step_avg:354.44ms
+step:146/1660 train_time:51745ms step_avg:354.42ms
+step:147/1660 train_time:52096ms step_avg:354.40ms
+step:148/1660 train_time:52447ms step_avg:354.37ms
+step:149/1660 train_time:52799ms step_avg:354.35ms
+step:150/1660 train_time:53160ms step_avg:354.40ms
+step:151/1660 train_time:53501ms step_avg:354.31ms
+step:152/1660 train_time:53854ms step_avg:354.31ms
+step:153/1660 train_time:54201ms step_avg:354.26ms
+step:154/1660 train_time:54556ms step_avg:354.26ms
+step:155/1660 train_time:54902ms step_avg:354.21ms
+step:156/1660 train_time:55254ms step_avg:354.19ms
+step:157/1660 train_time:55604ms step_avg:354.17ms
+step:158/1660 train_time:55958ms step_avg:354.16ms
+step:159/1660 train_time:56306ms step_avg:354.12ms
+step:160/1660 train_time:56657ms step_avg:354.11ms
+step:161/1660 train_time:57010ms step_avg:354.10ms
+step:162/1660 train_time:57359ms step_avg:354.07ms
+step:163/1660 train_time:57710ms step_avg:354.05ms
+step:164/1660 train_time:58062ms step_avg:354.03ms
+step:165/1660 train_time:58417ms step_avg:354.04ms
+step:166/1660 train_time:58766ms step_avg:354.01ms
+step:167/1660 train_time:59119ms step_avg:354.01ms
+step:168/1660 train_time:59470ms step_avg:353.99ms
+step:169/1660 train_time:59821ms step_avg:353.97ms
+step:170/1660 train_time:60173ms step_avg:353.96ms
+step:171/1660 train_time:60530ms step_avg:353.98ms
+step:172/1660 train_time:60875ms step_avg:353.92ms
+step:173/1660 train_time:61226ms step_avg:353.91ms
+step:174/1660 train_time:61580ms step_avg:353.91ms
+step:175/1660 train_time:61927ms step_avg:353.87ms
+step:176/1660 train_time:62279ms step_avg:353.86ms
+step:177/1660 train_time:62628ms step_avg:353.83ms
+step:178/1660 train_time:62993ms step_avg:353.89ms
+step:179/1660 train_time:63336ms step_avg:353.83ms
+step:180/1660 train_time:63688ms step_avg:353.82ms
+step:181/1660 train_time:64036ms step_avg:353.79ms
+step:182/1660 train_time:64386ms step_avg:353.77ms
+step:183/1660 train_time:64738ms step_avg:353.76ms
+step:184/1660 train_time:65086ms step_avg:353.73ms
+step:185/1660 train_time:65439ms step_avg:353.72ms
+step:186/1660 train_time:65792ms step_avg:353.72ms
+step:187/1660 train_time:66147ms step_avg:353.73ms
+step:188/1660 train_time:66492ms step_avg:353.68ms
+step:189/1660 train_time:66842ms step_avg:353.66ms
+step:190/1660 train_time:67195ms step_avg:353.66ms
+step:191/1660 train_time:67545ms step_avg:353.64ms
+step:192/1660 train_time:67895ms step_avg:353.62ms
+step:193/1660 train_time:68260ms step_avg:353.68ms
+step:194/1660 train_time:68610ms step_avg:353.66ms
+step:195/1660 train_time:68952ms step_avg:353.60ms
+step:196/1660 train_time:69303ms step_avg:353.59ms
+step:197/1660 train_time:69651ms step_avg:353.56ms
+step:198/1660 train_time:70004ms step_avg:353.56ms
+step:199/1660 train_time:70364ms step_avg:353.59ms
+step:200/1660 train_time:70717ms step_avg:353.59ms
+step:201/1660 train_time:71057ms step_avg:353.52ms
+step:202/1660 train_time:71410ms step_avg:353.52ms
+step:203/1660 train_time:71762ms step_avg:353.51ms
+step:204/1660 train_time:72115ms step_avg:353.50ms
+step:205/1660 train_time:72468ms step_avg:353.50ms
+step:206/1660 train_time:72819ms step_avg:353.49ms
+step:207/1660 train_time:73169ms step_avg:353.47ms
+step:208/1660 train_time:73528ms step_avg:353.50ms
+step:209/1660 train_time:73874ms step_avg:353.46ms
+step:210/1660 train_time:74227ms step_avg:353.46ms
+step:211/1660 train_time:74576ms step_avg:353.44ms
+step:212/1660 train_time:74926ms step_avg:353.43ms
+step:213/1660 train_time:75275ms step_avg:353.40ms
+step:214/1660 train_time:75628ms step_avg:353.40ms
+step:215/1660 train_time:75980ms step_avg:353.39ms
+step:216/1660 train_time:76330ms step_avg:353.38ms
+step:217/1660 train_time:76683ms step_avg:353.38ms
+step:218/1660 train_time:77035ms step_avg:353.37ms
+step:219/1660 train_time:77386ms step_avg:353.36ms
+step:220/1660 train_time:77736ms step_avg:353.35ms
+step:221/1660 train_time:78091ms step_avg:353.35ms
+step:222/1660 train_time:78441ms step_avg:353.34ms
+step:223/1660 train_time:78792ms step_avg:353.33ms
+step:224/1660 train_time:79143ms step_avg:353.32ms
+step:225/1660 train_time:79491ms step_avg:353.29ms
+step:226/1660 train_time:79843ms step_avg:353.29ms
+step:227/1660 train_time:80198ms step_avg:353.30ms
+step:228/1660 train_time:80551ms step_avg:353.30ms
+step:229/1660 train_time:80906ms step_avg:353.30ms
+step:230/1660 train_time:81251ms step_avg:353.26ms
+step:231/1660 train_time:81600ms step_avg:353.25ms
+step:232/1660 train_time:81954ms step_avg:353.25ms
+step:233/1660 train_time:82300ms step_avg:353.22ms
+step:234/1660 train_time:82652ms step_avg:353.21ms
+step:235/1660 train_time:83002ms step_avg:353.20ms
+step:236/1660 train_time:83352ms step_avg:353.19ms
+step:237/1660 train_time:83703ms step_avg:353.18ms
+step:238/1660 train_time:84055ms step_avg:353.17ms
+step:239/1660 train_time:84405ms step_avg:353.16ms
+step:240/1660 train_time:84754ms step_avg:353.14ms
+step:241/1660 train_time:85107ms step_avg:353.14ms
+step:242/1660 train_time:85461ms step_avg:353.14ms
+step:243/1660 train_time:85817ms step_avg:353.16ms
+step:244/1660 train_time:86164ms step_avg:353.13ms
+step:245/1660 train_time:86516ms step_avg:353.13ms
+step:246/1660 train_time:86882ms step_avg:353.18ms
+step:247/1660 train_time:87233ms step_avg:353.17ms
+step:248/1660 train_time:87567ms step_avg:353.09ms
+step:249/1660 train_time:87916ms step_avg:353.08ms
+step:250/1660 train_time:88271ms step_avg:353.08ms
+step:250/1660 val_loss:3.9681 train_time:88569ms step_avg:354.27ms
+step:251/1660 train_time:88838ms step_avg:353.93ms
+step:252/1660 train_time:89304ms step_avg:354.38ms
+step:253/1660 train_time:89659ms step_avg:354.38ms
+step:254/1660 train_time:90020ms step_avg:354.41ms
+step:255/1660 train_time:90357ms step_avg:354.34ms
+step:256/1660 train_time:90708ms step_avg:354.33ms
+step:257/1660 train_time:91058ms step_avg:354.31ms
+step:258/1660 train_time:91412ms step_avg:354.31ms
+step:259/1660 train_time:91765ms step_avg:354.31ms
+step:260/1660 train_time:92113ms step_avg:354.28ms
+step:261/1660 train_time:92463ms step_avg:354.26ms
+step:262/1660 train_time:92813ms step_avg:354.25ms
+step:263/1660 train_time:93184ms step_avg:354.31ms
+step:264/1660 train_time:93521ms step_avg:354.24ms
+step:265/1660 train_time:93885ms step_avg:354.28ms
+step:266/1660 train_time:94222ms step_avg:354.22ms
+step:267/1660 train_time:94572ms step_avg:354.20ms
+step:268/1660 train_time:94941ms step_avg:354.26ms
+step:269/1660 train_time:95280ms step_avg:354.20ms
+step:270/1660 train_time:95649ms step_avg:354.26ms
+step:271/1660 train_time:95984ms step_avg:354.18ms
+step:272/1660 train_time:96349ms step_avg:354.22ms
+step:273/1660 train_time:96689ms step_avg:354.17ms
+step:274/1660 train_time:97039ms step_avg:354.16ms
+step:275/1660 train_time:97405ms step_avg:354.20ms
+step:276/1660 train_time:97750ms step_avg:354.17ms
+step:277/1660 train_time:98098ms step_avg:354.14ms
+step:278/1660 train_time:98448ms step_avg:354.13ms
+step:279/1660 train_time:98801ms step_avg:354.13ms
+step:280/1660 train_time:99165ms step_avg:354.16ms
+step:281/1660 train_time:99510ms step_avg:354.13ms
+step:282/1660 train_time:99859ms step_avg:354.11ms
+step:283/1660 train_time:100218ms step_avg:354.13ms
+step:284/1660 train_time:100563ms step_avg:354.09ms
+step:285/1660 train_time:100910ms step_avg:354.07ms
+step:286/1660 train_time:101261ms step_avg:354.06ms
+step:287/1660 train_time:101614ms step_avg:354.06ms
+step:288/1660 train_time:101964ms step_avg:354.04ms
+step:289/1660 train_time:102318ms step_avg:354.04ms
+step:290/1660 train_time:102669ms step_avg:354.03ms
+step:291/1660 train_time:103030ms step_avg:354.06ms
+step:292/1660 train_time:103365ms step_avg:353.99ms
+step:293/1660 train_time:103718ms step_avg:353.99ms
+step:294/1660 train_time:104073ms step_avg:353.99ms
+step:295/1660 train_time:104420ms step_avg:353.97ms
+step:296/1660 train_time:104774ms step_avg:353.97ms
+step:297/1660 train_time:105123ms step_avg:353.95ms
+step:298/1660 train_time:105482ms step_avg:353.96ms
+step:299/1660 train_time:105833ms step_avg:353.96ms
+step:300/1660 train_time:106183ms step_avg:353.94ms
+step:301/1660 train_time:106537ms step_avg:353.94ms
+step:302/1660 train_time:106883ms step_avg:353.92ms
+step:303/1660 train_time:107248ms step_avg:353.95ms
+step:304/1660 train_time:107600ms step_avg:353.95ms
+step:305/1660 train_time:107950ms step_avg:353.93ms
+step:306/1660 train_time:108308ms step_avg:353.95ms
+step:307/1660 train_time:108641ms step_avg:353.88ms
+step:308/1660 train_time:108992ms step_avg:353.87ms
+step:309/1660 train_time:109346ms step_avg:353.87ms
+step:310/1660 train_time:109700ms step_avg:353.87ms
+step:311/1660 train_time:110051ms step_avg:353.86ms
+step:312/1660 train_time:110402ms step_avg:353.85ms
+step:313/1660 train_time:110749ms step_avg:353.83ms
+step:314/1660 train_time:111101ms step_avg:353.82ms
+step:315/1660 train_time:111455ms step_avg:353.82ms
+step:316/1660 train_time:111804ms step_avg:353.81ms
+step:317/1660 train_time:112151ms step_avg:353.79ms
+step:318/1660 train_time:112506ms step_avg:353.79ms
+step:319/1660 train_time:112855ms step_avg:353.78ms
+step:320/1660 train_time:113210ms step_avg:353.78ms
+step:321/1660 train_time:113562ms step_avg:353.78ms
+step:322/1660 train_time:113907ms step_avg:353.75ms
+step:323/1660 train_time:114263ms step_avg:353.76ms
+step:324/1660 train_time:114616ms step_avg:353.75ms
+step:325/1660 train_time:114960ms step_avg:353.72ms
+step:326/1660 train_time:115319ms step_avg:353.74ms
+step:327/1660 train_time:115666ms step_avg:353.72ms
+step:328/1660 train_time:116013ms step_avg:353.70ms
+step:329/1660 train_time:116364ms step_avg:353.69ms
+step:330/1660 train_time:116717ms step_avg:353.69ms
+step:331/1660 train_time:117073ms step_avg:353.70ms
+step:332/1660 train_time:117432ms step_avg:353.71ms
+step:333/1660 train_time:117773ms step_avg:353.67ms
+step:334/1660 train_time:118129ms step_avg:353.68ms
+step:335/1660 train_time:118474ms step_avg:353.65ms
+step:336/1660 train_time:118832ms step_avg:353.67ms
+step:337/1660 train_time:119175ms step_avg:353.63ms
+step:338/1660 train_time:119524ms step_avg:353.62ms
+step:339/1660 train_time:119877ms step_avg:353.62ms
+step:340/1660 train_time:120229ms step_avg:353.61ms
+step:341/1660 train_time:120583ms step_avg:353.62ms
+step:342/1660 train_time:120935ms step_avg:353.61ms
+step:343/1660 train_time:121291ms step_avg:353.62ms
+step:344/1660 train_time:121642ms step_avg:353.61ms
+step:345/1660 train_time:121992ms step_avg:353.60ms
+step:346/1660 train_time:122339ms step_avg:353.58ms
+step:347/1660 train_time:122701ms step_avg:353.60ms
+step:348/1660 train_time:123047ms step_avg:353.58ms
+step:349/1660 train_time:123397ms step_avg:353.57ms
+step:350/1660 train_time:123746ms step_avg:353.56ms
+step:351/1660 train_time:124104ms step_avg:353.57ms
+step:352/1660 train_time:124447ms step_avg:353.54ms
+step:353/1660 train_time:124801ms step_avg:353.54ms
+step:354/1660 train_time:125147ms step_avg:353.52ms
+step:355/1660 train_time:125506ms step_avg:353.54ms
+step:356/1660 train_time:125856ms step_avg:353.53ms
+step:357/1660 train_time:126200ms step_avg:353.50ms
+step:358/1660 train_time:126567ms step_avg:353.54ms
+step:359/1660 train_time:126911ms step_avg:353.51ms
+step:360/1660 train_time:127264ms step_avg:353.51ms
+step:361/1660 train_time:127612ms step_avg:353.50ms
+step:362/1660 train_time:127959ms step_avg:353.48ms
+step:363/1660 train_time:128316ms step_avg:353.49ms
+step:364/1660 train_time:128663ms step_avg:353.47ms
+step:365/1660 train_time:129011ms step_avg:353.45ms
+step:366/1660 train_time:129363ms step_avg:353.45ms
+step:367/1660 train_time:129719ms step_avg:353.46ms
+step:368/1660 train_time:130069ms step_avg:353.45ms
+step:369/1660 train_time:130418ms step_avg:353.44ms
+step:370/1660 train_time:130770ms step_avg:353.43ms
+step:371/1660 train_time:131120ms step_avg:353.42ms
+step:372/1660 train_time:131472ms step_avg:353.42ms
+step:373/1660 train_time:131824ms step_avg:353.42ms
+step:374/1660 train_time:132179ms step_avg:353.42ms
+step:375/1660 train_time:132531ms step_avg:353.42ms
+step:375/1660 val_loss:3.8104 train_time:132827ms step_avg:354.20ms
+step:376/1660 train_time:133107ms step_avg:354.01ms
+step:377/1660 train_time:133379ms step_avg:353.79ms
+step:378/1660 train_time:133731ms step_avg:353.79ms
+step:379/1660 train_time:134081ms step_avg:353.77ms
+step:380/1660 train_time:134436ms step_avg:353.78ms
+step:381/1660 train_time:134785ms step_avg:353.77ms
+step:382/1660 train_time:135137ms step_avg:353.76ms
+step:383/1660 train_time:135487ms step_avg:353.75ms
+step:384/1660 train_time:135838ms step_avg:353.75ms
+step:385/1660 train_time:136189ms step_avg:353.74ms
+step:386/1660 train_time:136542ms step_avg:353.73ms
+step:387/1660 train_time:136892ms step_avg:353.73ms
+step:388/1660 train_time:137244ms step_avg:353.72ms
+step:389/1660 train_time:137598ms step_avg:353.72ms
+step:390/1660 train_time:137946ms step_avg:353.71ms
+step:391/1660 train_time:138300ms step_avg:353.71ms
+step:392/1660 train_time:138650ms step_avg:353.70ms
+step:393/1660 train_time:139001ms step_avg:353.69ms
+step:394/1660 train_time:139353ms step_avg:353.69ms
+step:395/1660 train_time:139703ms step_avg:353.68ms
+step:396/1660 train_time:140055ms step_avg:353.67ms
+step:397/1660 train_time:140404ms step_avg:353.66ms
+step:398/1660 train_time:140756ms step_avg:353.66ms
+step:399/1660 train_time:141114ms step_avg:353.67ms
+step:400/1660 train_time:141459ms step_avg:353.65ms
+step:401/1660 train_time:141811ms step_avg:353.64ms
+step:402/1660 train_time:142161ms step_avg:353.63ms
+step:403/1660 train_time:142512ms step_avg:353.63ms
+step:404/1660 train_time:142868ms step_avg:353.63ms
+step:405/1660 train_time:143222ms step_avg:353.64ms
+step:406/1660 train_time:143566ms step_avg:353.61ms
+step:407/1660 train_time:143927ms step_avg:353.63ms
+step:408/1660 train_time:144273ms step_avg:353.61ms
+step:409/1660 train_time:144630ms step_avg:353.62ms
+step:410/1660 train_time:144976ms step_avg:353.60ms
+step:411/1660 train_time:145321ms step_avg:353.58ms
+step:412/1660 train_time:145670ms step_avg:353.57ms
+step:413/1660 train_time:146029ms step_avg:353.58ms
+step:414/1660 train_time:146377ms step_avg:353.57ms
+step:415/1660 train_time:146724ms step_avg:353.55ms
+step:416/1660 train_time:147079ms step_avg:353.56ms
+step:417/1660 train_time:147440ms step_avg:353.57ms
+step:418/1660 train_time:147797ms step_avg:353.58ms
+step:419/1660 train_time:148129ms step_avg:353.53ms
+step:420/1660 train_time:148488ms step_avg:353.54ms
+step:421/1660 train_time:148836ms step_avg:353.53ms
+step:422/1660 train_time:149201ms step_avg:353.56ms
+step:423/1660 train_time:149544ms step_avg:353.53ms
+step:424/1660 train_time:149889ms step_avg:353.51ms
+step:425/1660 train_time:150254ms step_avg:353.54ms
+step:426/1660 train_time:150593ms step_avg:353.50ms
+step:427/1660 train_time:150943ms step_avg:353.50ms
+step:428/1660 train_time:151305ms step_avg:353.52ms
+step:429/1660 train_time:151642ms step_avg:353.48ms
+step:430/1660 train_time:151994ms step_avg:353.48ms
+step:431/1660 train_time:152352ms step_avg:353.48ms
+step:432/1660 train_time:152697ms step_avg:353.46ms
+step:433/1660 train_time:153065ms step_avg:353.50ms
+step:434/1660 train_time:153417ms step_avg:353.49ms
+step:435/1660 train_time:153768ms step_avg:353.49ms
+step:436/1660 train_time:154119ms step_avg:353.48ms
+step:437/1660 train_time:154470ms step_avg:353.48ms
+step:438/1660 train_time:154825ms step_avg:353.48ms
+step:439/1660 train_time:155173ms step_avg:353.47ms
+step:440/1660 train_time:155525ms step_avg:353.46ms
+step:441/1660 train_time:155878ms step_avg:353.46ms
+step:442/1660 train_time:156219ms step_avg:353.44ms
+step:443/1660 train_time:156570ms step_avg:353.43ms
+step:444/1660 train_time:156923ms step_avg:353.43ms
+step:445/1660 train_time:157281ms step_avg:353.44ms
+step:446/1660 train_time:157633ms step_avg:353.44ms
+step:447/1660 train_time:157991ms step_avg:353.45ms
+step:448/1660 train_time:158333ms step_avg:353.42ms
+step:449/1660 train_time:158683ms step_avg:353.41ms
+step:450/1660 train_time:159034ms step_avg:353.41ms
+step:451/1660 train_time:159387ms step_avg:353.41ms
+step:452/1660 train_time:159742ms step_avg:353.41ms
+step:453/1660 train_time:160088ms step_avg:353.40ms
+step:454/1660 train_time:160439ms step_avg:353.39ms
+step:455/1660 train_time:160803ms step_avg:353.41ms
+step:456/1660 train_time:161150ms step_avg:353.40ms
+step:457/1660 train_time:161502ms step_avg:353.40ms
+step:458/1660 train_time:161851ms step_avg:353.39ms
+step:459/1660 train_time:162200ms step_avg:353.38ms
+step:460/1660 train_time:162554ms step_avg:353.38ms
+step:461/1660 train_time:162899ms step_avg:353.36ms
+step:462/1660 train_time:163250ms step_avg:353.36ms
+step:463/1660 train_time:163600ms step_avg:353.35ms
+step:464/1660 train_time:163950ms step_avg:353.34ms
+step:465/1660 train_time:164301ms step_avg:353.34ms
+step:466/1660 train_time:164656ms step_avg:353.34ms
+step:467/1660 train_time:165001ms step_avg:353.32ms
+step:468/1660 train_time:165352ms step_avg:353.32ms
+step:469/1660 train_time:165707ms step_avg:353.32ms
+step:470/1660 train_time:166055ms step_avg:353.31ms
+step:471/1660 train_time:166414ms step_avg:353.32ms
+step:472/1660 train_time:166747ms step_avg:353.28ms
+step:473/1660 train_time:167098ms step_avg:353.27ms
+step:474/1660 train_time:167451ms step_avg:353.27ms
+step:475/1660 train_time:167802ms step_avg:353.27ms
+step:476/1660 train_time:168151ms step_avg:353.26ms
+step:477/1660 train_time:168502ms step_avg:353.25ms
+step:478/1660 train_time:168855ms step_avg:353.25ms
+step:479/1660 train_time:169205ms step_avg:353.25ms
+step:480/1660 train_time:169556ms step_avg:353.24ms
+step:481/1660 train_time:169913ms step_avg:353.25ms
+step:482/1660 train_time:170275ms step_avg:353.27ms
+step:483/1660 train_time:170625ms step_avg:353.26ms
+step:484/1660 train_time:170968ms step_avg:353.24ms
+step:485/1660 train_time:171316ms step_avg:353.23ms
+step:486/1660 train_time:171668ms step_avg:353.23ms
+step:487/1660 train_time:172017ms step_avg:353.22ms
+step:488/1660 train_time:172368ms step_avg:353.21ms
+step:489/1660 train_time:172719ms step_avg:353.21ms
+step:490/1660 train_time:173080ms step_avg:353.22ms
+step:491/1660 train_time:173424ms step_avg:353.21ms
+step:492/1660 train_time:173774ms step_avg:353.20ms
+step:493/1660 train_time:174130ms step_avg:353.20ms
+step:494/1660 train_time:174476ms step_avg:353.19ms
+step:495/1660 train_time:174827ms step_avg:353.19ms
+step:496/1660 train_time:175178ms step_avg:353.18ms
+step:497/1660 train_time:175530ms step_avg:353.18ms
+step:498/1660 train_time:175881ms step_avg:353.17ms
+step:499/1660 train_time:176236ms step_avg:353.18ms
+step:500/1660 train_time:176585ms step_avg:353.17ms
+step:500/1660 val_loss:3.7106 train_time:176883ms step_avg:353.77ms
+step:501/1660 train_time:177159ms step_avg:353.61ms
+step:502/1660 train_time:177457ms step_avg:353.50ms
+step:503/1660 train_time:177802ms step_avg:353.48ms
+step:504/1660 train_time:178151ms step_avg:353.47ms
+step:505/1660 train_time:178507ms step_avg:353.48ms
+step:506/1660 train_time:178855ms step_avg:353.47ms
+step:507/1660 train_time:179210ms step_avg:353.47ms
+step:508/1660 train_time:179565ms step_avg:353.47ms
+step:509/1660 train_time:179913ms step_avg:353.46ms
+step:510/1660 train_time:180265ms step_avg:353.46ms
+step:511/1660 train_time:180615ms step_avg:353.45ms
+step:512/1660 train_time:180969ms step_avg:353.45ms
+step:513/1660 train_time:181324ms step_avg:353.46ms
+step:514/1660 train_time:181675ms step_avg:353.45ms
+step:515/1660 train_time:182023ms step_avg:353.44ms
+step:516/1660 train_time:182370ms step_avg:353.43ms
+step:517/1660 train_time:182719ms step_avg:353.42ms
+step:518/1660 train_time:183069ms step_avg:353.41ms
+step:519/1660 train_time:183431ms step_avg:353.43ms
+step:520/1660 train_time:183772ms step_avg:353.41ms
+step:521/1660 train_time:184138ms step_avg:353.43ms
+step:522/1660 train_time:184490ms step_avg:353.43ms
+step:523/1660 train_time:184850ms step_avg:353.44ms
+step:524/1660 train_time:185202ms step_avg:353.44ms
+step:525/1660 train_time:185555ms step_avg:353.44ms
+step:526/1660 train_time:185903ms step_avg:353.43ms
+step:527/1660 train_time:186259ms step_avg:353.43ms
+step:528/1660 train_time:186591ms step_avg:353.39ms
+step:529/1660 train_time:186940ms step_avg:353.38ms
+step:530/1660 train_time:187302ms step_avg:353.40ms
+step:531/1660 train_time:187642ms step_avg:353.37ms
+step:532/1660 train_time:187990ms step_avg:353.37ms
+step:533/1660 train_time:188340ms step_avg:353.36ms
+step:534/1660 train_time:188712ms step_avg:353.39ms
+step:535/1660 train_time:189057ms step_avg:353.38ms
+step:536/1660 train_time:189400ms step_avg:353.36ms
+step:537/1660 train_time:189745ms step_avg:353.34ms
+step:538/1660 train_time:190101ms step_avg:353.35ms
+step:539/1660 train_time:190450ms step_avg:353.34ms
+step:540/1660 train_time:190801ms step_avg:353.33ms
+step:541/1660 train_time:191149ms step_avg:353.33ms
+step:542/1660 train_time:191509ms step_avg:353.34ms
+step:543/1660 train_time:191853ms step_avg:353.32ms
+step:544/1660 train_time:192218ms step_avg:353.34ms
+step:545/1660 train_time:192563ms step_avg:353.33ms
+step:546/1660 train_time:192921ms step_avg:353.34ms
+step:547/1660 train_time:193281ms step_avg:353.35ms
+step:548/1660 train_time:193623ms step_avg:353.33ms
+step:549/1660 train_time:193995ms step_avg:353.36ms
+step:550/1660 train_time:194340ms step_avg:353.35ms
+step:551/1660 train_time:194690ms step_avg:353.34ms
+step:552/1660 train_time:195039ms step_avg:353.33ms
+step:553/1660 train_time:195390ms step_avg:353.33ms
+step:554/1660 train_time:195744ms step_avg:353.33ms
+step:555/1660 train_time:196080ms step_avg:353.30ms
+step:556/1660 train_time:196438ms step_avg:353.31ms
+step:557/1660 train_time:196809ms step_avg:353.34ms
+step:558/1660 train_time:197145ms step_avg:353.31ms
+step:559/1660 train_time:197499ms step_avg:353.31ms
+step:560/1660 train_time:197860ms step_avg:353.32ms
+step:561/1660 train_time:198207ms step_avg:353.31ms
+step:562/1660 train_time:198560ms step_avg:353.31ms
+step:563/1660 train_time:198916ms step_avg:353.31ms
+step:564/1660 train_time:199267ms step_avg:353.31ms
+step:565/1660 train_time:199618ms step_avg:353.31ms
+step:566/1660 train_time:199976ms step_avg:353.32ms
+step:567/1660 train_time:200335ms step_avg:353.32ms
+step:568/1660 train_time:200684ms step_avg:353.32ms
+step:569/1660 train_time:201036ms step_avg:353.31ms
+step:570/1660 train_time:201391ms step_avg:353.32ms
+step:571/1660 train_time:201742ms step_avg:353.31ms
+step:572/1660 train_time:202101ms step_avg:353.32ms
+step:573/1660 train_time:202452ms step_avg:353.32ms
+step:574/1660 train_time:202804ms step_avg:353.32ms
+step:575/1660 train_time:203171ms step_avg:353.34ms
+step:576/1660 train_time:203514ms step_avg:353.32ms
+step:577/1660 train_time:203868ms step_avg:353.32ms
+step:578/1660 train_time:204231ms step_avg:353.34ms
+step:579/1660 train_time:204576ms step_avg:353.33ms
+step:580/1660 train_time:204928ms step_avg:353.32ms
+step:581/1660 train_time:205282ms step_avg:353.33ms
+step:582/1660 train_time:205645ms step_avg:353.34ms
+step:583/1660 train_time:205991ms step_avg:353.33ms
+step:584/1660 train_time:206344ms step_avg:353.33ms
+step:585/1660 train_time:206702ms step_avg:353.34ms
+step:586/1660 train_time:207060ms step_avg:353.35ms
+step:587/1660 train_time:207415ms step_avg:353.35ms
+step:588/1660 train_time:207762ms step_avg:353.34ms
+step:589/1660 train_time:208117ms step_avg:353.34ms
+step:590/1660 train_time:208476ms step_avg:353.35ms
+step:591/1660 train_time:208830ms step_avg:353.35ms
+step:592/1660 train_time:209179ms step_avg:353.34ms
+step:593/1660 train_time:209529ms step_avg:353.34ms
+step:594/1660 train_time:209882ms step_avg:353.34ms
+step:595/1660 train_time:210236ms step_avg:353.34ms
+step:596/1660 train_time:210590ms step_avg:353.34ms
+step:597/1660 train_time:210942ms step_avg:353.34ms
+step:598/1660 train_time:211294ms step_avg:353.33ms
+step:599/1660 train_time:211651ms step_avg:353.34ms
+step:600/1660 train_time:212006ms step_avg:353.34ms
+step:601/1660 train_time:212360ms step_avg:353.35ms
+step:602/1660 train_time:212711ms step_avg:353.34ms
+step:603/1660 train_time:213072ms step_avg:353.35ms
+step:604/1660 train_time:213431ms step_avg:353.36ms
+step:605/1660 train_time:213790ms step_avg:353.37ms
+step:606/1660 train_time:214130ms step_avg:353.35ms
+step:607/1660 train_time:214483ms step_avg:353.35ms
+step:608/1660 train_time:214834ms step_avg:353.34ms
+step:609/1660 train_time:215186ms step_avg:353.34ms
+step:610/1660 train_time:215555ms step_avg:353.37ms
+step:611/1660 train_time:215900ms step_avg:353.35ms
+step:612/1660 train_time:216263ms step_avg:353.37ms
+step:613/1660 train_time:216615ms step_avg:353.37ms
+step:614/1660 train_time:216956ms step_avg:353.35ms
+step:615/1660 train_time:217314ms step_avg:353.36ms
+step:616/1660 train_time:217663ms step_avg:353.35ms
+step:617/1660 train_time:218027ms step_avg:353.37ms
+step:618/1660 train_time:218372ms step_avg:353.35ms
+step:619/1660 train_time:218724ms step_avg:353.35ms
+step:620/1660 train_time:219077ms step_avg:353.35ms
+step:621/1660 train_time:219430ms step_avg:353.35ms
+step:622/1660 train_time:219783ms step_avg:353.35ms
+step:623/1660 train_time:220139ms step_avg:353.35ms
+step:624/1660 train_time:220492ms step_avg:353.35ms
+step:625/1660 train_time:220844ms step_avg:353.35ms
+step:625/1660 val_loss:3.6104 train_time:221148ms step_avg:353.84ms
+step:626/1660 train_time:221427ms step_avg:353.72ms
+step:627/1660 train_time:221717ms step_avg:353.62ms
+step:628/1660 train_time:222069ms step_avg:353.61ms
+step:629/1660 train_time:222421ms step_avg:353.61ms
+step:630/1660 train_time:222781ms step_avg:353.62ms
+step:631/1660 train_time:223128ms step_avg:353.61ms
+step:632/1660 train_time:223485ms step_avg:353.62ms
+step:633/1660 train_time:223835ms step_avg:353.61ms
+step:634/1660 train_time:224189ms step_avg:353.61ms
+step:635/1660 train_time:224550ms step_avg:353.62ms
+step:636/1660 train_time:224899ms step_avg:353.61ms
+step:637/1660 train_time:225253ms step_avg:353.62ms
+step:638/1660 train_time:225615ms step_avg:353.63ms
+step:639/1660 train_time:225965ms step_avg:353.62ms
+step:640/1660 train_time:226313ms step_avg:353.61ms
+step:641/1660 train_time:226665ms step_avg:353.61ms
+step:642/1660 train_time:227021ms step_avg:353.61ms
+step:643/1660 train_time:227374ms step_avg:353.61ms
+step:644/1660 train_time:227727ms step_avg:353.61ms
+step:645/1660 train_time:228083ms step_avg:353.62ms
+step:646/1660 train_time:228435ms step_avg:353.62ms
+step:647/1660 train_time:228788ms step_avg:353.61ms
+step:648/1660 train_time:229142ms step_avg:353.61ms
+step:649/1660 train_time:229494ms step_avg:353.61ms
+step:650/1660 train_time:229850ms step_avg:353.61ms
+step:651/1660 train_time:230203ms step_avg:353.61ms
+step:652/1660 train_time:230563ms step_avg:353.62ms
+step:653/1660 train_time:230927ms step_avg:353.64ms
+step:654/1660 train_time:231279ms step_avg:353.64ms
+step:655/1660 train_time:231629ms step_avg:353.63ms
+step:656/1660 train_time:231971ms step_avg:353.61ms
+step:657/1660 train_time:232324ms step_avg:353.61ms
+step:658/1660 train_time:232692ms step_avg:353.63ms
+step:659/1660 train_time:233046ms step_avg:353.64ms
+step:660/1660 train_time:233382ms step_avg:353.61ms
+step:661/1660 train_time:233740ms step_avg:353.62ms
+step:662/1660 train_time:234092ms step_avg:353.61ms
+step:663/1660 train_time:234462ms step_avg:353.64ms
+step:664/1660 train_time:234816ms step_avg:353.64ms
+step:665/1660 train_time:235158ms step_avg:353.62ms
+step:666/1660 train_time:235510ms step_avg:353.62ms
+step:667/1660 train_time:235865ms step_avg:353.62ms
+step:668/1660 train_time:236214ms step_avg:353.61ms
+step:669/1660 train_time:236578ms step_avg:353.63ms
+step:670/1660 train_time:236937ms step_avg:353.64ms
+step:671/1660 train_time:237282ms step_avg:353.62ms
+step:672/1660 train_time:237640ms step_avg:353.63ms
+step:673/1660 train_time:237989ms step_avg:353.62ms
+step:674/1660 train_time:238337ms step_avg:353.62ms
+step:675/1660 train_time:238687ms step_avg:353.61ms
+step:676/1660 train_time:239042ms step_avg:353.61ms
+step:677/1660 train_time:239402ms step_avg:353.62ms
+step:678/1660 train_time:239760ms step_avg:353.63ms
+step:679/1660 train_time:240110ms step_avg:353.62ms
+step:680/1660 train_time:240465ms step_avg:353.62ms
+step:681/1660 train_time:240813ms step_avg:353.62ms
+step:682/1660 train_time:241167ms step_avg:353.62ms
+step:683/1660 train_time:241529ms step_avg:353.63ms
+step:684/1660 train_time:241882ms step_avg:353.63ms
+step:685/1660 train_time:242231ms step_avg:353.62ms
+step:686/1660 train_time:242583ms step_avg:353.62ms
+step:687/1660 train_time:242938ms step_avg:353.62ms
+step:688/1660 train_time:243291ms step_avg:353.62ms
+step:689/1660 train_time:243645ms step_avg:353.62ms
+step:690/1660 train_time:244000ms step_avg:353.62ms
+step:691/1660 train_time:244354ms step_avg:353.62ms
+step:692/1660 train_time:244708ms step_avg:353.62ms
+step:693/1660 train_time:245065ms step_avg:353.63ms
+step:694/1660 train_time:245415ms step_avg:353.62ms
+step:695/1660 train_time:245769ms step_avg:353.62ms
+step:696/1660 train_time:246128ms step_avg:353.63ms
+step:697/1660 train_time:246491ms step_avg:353.65ms
+step:698/1660 train_time:246838ms step_avg:353.64ms
+step:699/1660 train_time:247187ms step_avg:353.63ms
+step:700/1660 train_time:247541ms step_avg:353.63ms
+step:701/1660 train_time:247902ms step_avg:353.64ms
+step:702/1660 train_time:248253ms step_avg:353.64ms
+step:703/1660 train_time:248603ms step_avg:353.63ms
+step:704/1660 train_time:248957ms step_avg:353.63ms
+step:705/1660 train_time:249310ms step_avg:353.63ms
+step:706/1660 train_time:249663ms step_avg:353.63ms
+step:707/1660 train_time:250016ms step_avg:353.63ms
+step:708/1660 train_time:250372ms step_avg:353.63ms
+step:709/1660 train_time:250726ms step_avg:353.63ms
+step:710/1660 train_time:251076ms step_avg:353.63ms
+step:711/1660 train_time:251430ms step_avg:353.63ms
+step:712/1660 train_time:251785ms step_avg:353.63ms
+step:713/1660 train_time:252139ms step_avg:353.63ms
+step:714/1660 train_time:252493ms step_avg:353.63ms
+step:715/1660 train_time:252846ms step_avg:353.63ms
+step:716/1660 train_time:253200ms step_avg:353.63ms
+step:717/1660 train_time:253552ms step_avg:353.63ms
+step:718/1660 train_time:253905ms step_avg:353.63ms
+step:719/1660 train_time:254259ms step_avg:353.63ms
+step:720/1660 train_time:254615ms step_avg:353.63ms
+step:721/1660 train_time:254969ms step_avg:353.63ms
+step:722/1660 train_time:255323ms step_avg:353.63ms
+step:723/1660 train_time:255684ms step_avg:353.64ms
+step:724/1660 train_time:256044ms step_avg:353.65ms
+step:725/1660 train_time:256394ms step_avg:353.65ms
+step:726/1660 train_time:256747ms step_avg:353.65ms
+step:727/1660 train_time:257101ms step_avg:353.65ms
+step:728/1660 train_time:257450ms step_avg:353.64ms
+step:729/1660 train_time:257801ms step_avg:353.64ms
+step:730/1660 train_time:258157ms step_avg:353.64ms
+step:731/1660 train_time:258509ms step_avg:353.64ms
+step:732/1660 train_time:258861ms step_avg:353.64ms
+step:733/1660 train_time:259216ms step_avg:353.64ms
+step:734/1660 train_time:259571ms step_avg:353.64ms
+step:735/1660 train_time:259923ms step_avg:353.64ms
+step:736/1660 train_time:260279ms step_avg:353.64ms
+step:737/1660 train_time:260632ms step_avg:353.64ms
+step:738/1660 train_time:260989ms step_avg:353.64ms
+step:739/1660 train_time:261343ms step_avg:353.64ms
+step:740/1660 train_time:261703ms step_avg:353.65ms
+step:741/1660 train_time:262049ms step_avg:353.64ms
+step:742/1660 train_time:262401ms step_avg:353.64ms
+step:743/1660 train_time:262758ms step_avg:353.64ms
+step:744/1660 train_time:263121ms step_avg:353.66ms
+step:745/1660 train_time:263477ms step_avg:353.66ms
+step:746/1660 train_time:263841ms step_avg:353.67ms
+step:747/1660 train_time:264178ms step_avg:353.65ms
+step:748/1660 train_time:264532ms step_avg:353.65ms
+step:749/1660 train_time:264884ms step_avg:353.65ms
+step:750/1660 train_time:265240ms step_avg:353.65ms
+step:750/1660 val_loss:3.5562 train_time:265538ms step_avg:354.05ms
+step:751/1660 train_time:265808ms step_avg:353.94ms
+step:752/1660 train_time:266088ms step_avg:353.84ms
+step:753/1660 train_time:266447ms step_avg:353.85ms
+step:754/1660 train_time:266800ms step_avg:353.85ms
+step:755/1660 train_time:267149ms step_avg:353.84ms
+step:756/1660 train_time:267506ms step_avg:353.84ms
+step:757/1660 train_time:267859ms step_avg:353.84ms
+step:758/1660 train_time:268213ms step_avg:353.84ms
+step:759/1660 train_time:268566ms step_avg:353.84ms
+step:760/1660 train_time:268923ms step_avg:353.85ms
+step:761/1660 train_time:269272ms step_avg:353.84ms
+step:762/1660 train_time:269627ms step_avg:353.84ms
+step:763/1660 train_time:269981ms step_avg:353.84ms
+step:764/1660 train_time:270336ms step_avg:353.84ms
+step:765/1660 train_time:270690ms step_avg:353.84ms
+step:766/1660 train_time:271043ms step_avg:353.84ms
+step:767/1660 train_time:271397ms step_avg:353.84ms
+step:768/1660 train_time:271757ms step_avg:353.85ms
+step:769/1660 train_time:272105ms step_avg:353.84ms
+step:770/1660 train_time:272457ms step_avg:353.84ms
+step:771/1660 train_time:272813ms step_avg:353.84ms
+step:772/1660 train_time:273170ms step_avg:353.85ms
+step:773/1660 train_time:273529ms step_avg:353.85ms
+step:774/1660 train_time:273873ms step_avg:353.84ms
+step:775/1660 train_time:274227ms step_avg:353.84ms
+step:776/1660 train_time:274580ms step_avg:353.84ms
+step:777/1660 train_time:274935ms step_avg:353.84ms
+step:778/1660 train_time:275289ms step_avg:353.84ms
+step:779/1660 train_time:275641ms step_avg:353.84ms
+step:780/1660 train_time:276007ms step_avg:353.85ms
+step:781/1660 train_time:276356ms step_avg:353.85ms
+step:782/1660 train_time:276712ms step_avg:353.85ms
+step:783/1660 train_time:277060ms step_avg:353.84ms
+step:784/1660 train_time:277420ms step_avg:353.85ms
+step:785/1660 train_time:277769ms step_avg:353.85ms
+step:786/1660 train_time:278120ms step_avg:353.84ms
+step:787/1660 train_time:278473ms step_avg:353.84ms
+step:788/1660 train_time:278824ms step_avg:353.84ms
+step:789/1660 train_time:279179ms step_avg:353.84ms
+step:790/1660 train_time:279532ms step_avg:353.84ms
+step:791/1660 train_time:279889ms step_avg:353.84ms
+step:792/1660 train_time:280248ms step_avg:353.85ms
+step:793/1660 train_time:280595ms step_avg:353.84ms
+step:794/1660 train_time:280949ms step_avg:353.84ms
+step:795/1660 train_time:281317ms step_avg:353.86ms
+step:796/1660 train_time:281670ms step_avg:353.86ms
+step:797/1660 train_time:282018ms step_avg:353.85ms
+step:798/1660 train_time:282366ms step_avg:353.84ms
+step:799/1660 train_time:282720ms step_avg:353.84ms
+step:800/1660 train_time:283078ms step_avg:353.85ms
+step:801/1660 train_time:283430ms step_avg:353.84ms
+step:802/1660 train_time:283779ms step_avg:353.84ms
+step:803/1660 train_time:284134ms step_avg:353.84ms
+step:804/1660 train_time:284489ms step_avg:353.84ms
+step:805/1660 train_time:284841ms step_avg:353.84ms
+step:806/1660 train_time:285195ms step_avg:353.84ms
+step:807/1660 train_time:285549ms step_avg:353.84ms
+step:808/1660 train_time:285902ms step_avg:353.84ms
+step:809/1660 train_time:286255ms step_avg:353.84ms
+step:810/1660 train_time:286621ms step_avg:353.85ms
+step:811/1660 train_time:286979ms step_avg:353.86ms
+step:812/1660 train_time:287324ms step_avg:353.85ms
+step:813/1660 train_time:287682ms step_avg:353.85ms
+step:814/1660 train_time:288042ms step_avg:353.86ms
+step:815/1660 train_time:288379ms step_avg:353.84ms
+step:816/1660 train_time:288739ms step_avg:353.85ms
+step:817/1660 train_time:289092ms step_avg:353.85ms
+step:818/1660 train_time:289440ms step_avg:353.84ms
+step:819/1660 train_time:289792ms step_avg:353.84ms
+step:820/1660 train_time:290147ms step_avg:353.84ms
+step:821/1660 train_time:290503ms step_avg:353.84ms
+step:822/1660 train_time:290862ms step_avg:353.85ms
+step:823/1660 train_time:291218ms step_avg:353.85ms
+step:824/1660 train_time:291564ms step_avg:353.84ms
+step:825/1660 train_time:291916ms step_avg:353.84ms
+step:826/1660 train_time:292269ms step_avg:353.84ms
+step:827/1660 train_time:292622ms step_avg:353.84ms
+step:828/1660 train_time:292981ms step_avg:353.84ms
+step:829/1660 train_time:293339ms step_avg:353.85ms
+step:830/1660 train_time:293684ms step_avg:353.84ms
+step:831/1660 train_time:294046ms step_avg:353.85ms
+step:832/1660 train_time:294398ms step_avg:353.84ms
+step:833/1660 train_time:294757ms step_avg:353.85ms
+step:834/1660 train_time:295111ms step_avg:353.85ms
+step:835/1660 train_time:295460ms step_avg:353.84ms
+step:836/1660 train_time:295822ms step_avg:353.85ms
+step:837/1660 train_time:296178ms step_avg:353.86ms
+step:838/1660 train_time:296528ms step_avg:353.85ms
+step:839/1660 train_time:296889ms step_avg:353.86ms
+step:840/1660 train_time:297237ms step_avg:353.85ms
+step:841/1660 train_time:297589ms step_avg:353.85ms
+step:842/1660 train_time:297938ms step_avg:353.85ms
+step:843/1660 train_time:298297ms step_avg:353.85ms
+step:844/1660 train_time:298646ms step_avg:353.85ms
+step:845/1660 train_time:298999ms step_avg:353.85ms
+step:846/1660 train_time:299352ms step_avg:353.84ms
+step:847/1660 train_time:299706ms step_avg:353.84ms
+step:848/1660 train_time:300067ms step_avg:353.85ms
+step:849/1660 train_time:300415ms step_avg:353.85ms
+step:850/1660 train_time:300784ms step_avg:353.86ms
+step:851/1660 train_time:301127ms step_avg:353.85ms
+step:852/1660 train_time:301487ms step_avg:353.86ms
+step:853/1660 train_time:301836ms step_avg:353.85ms
+step:854/1660 train_time:302188ms step_avg:353.85ms
+step:855/1660 train_time:302539ms step_avg:353.85ms
+step:856/1660 train_time:302905ms step_avg:353.86ms
+step:857/1660 train_time:303262ms step_avg:353.86ms
+step:858/1660 train_time:303611ms step_avg:353.86ms
+step:859/1660 train_time:303965ms step_avg:353.86ms
+step:860/1660 train_time:304315ms step_avg:353.86ms
+step:861/1660 train_time:304673ms step_avg:353.86ms
+step:862/1660 train_time:305034ms step_avg:353.87ms
+step:863/1660 train_time:305375ms step_avg:353.85ms
+step:864/1660 train_time:305741ms step_avg:353.87ms
+step:865/1660 train_time:306091ms step_avg:353.86ms
+step:866/1660 train_time:306443ms step_avg:353.86ms
+step:867/1660 train_time:306798ms step_avg:353.86ms
+step:868/1660 train_time:307149ms step_avg:353.86ms
+step:869/1660 train_time:307501ms step_avg:353.86ms
+step:870/1660 train_time:307854ms step_avg:353.86ms
+step:871/1660 train_time:308206ms step_avg:353.85ms
+step:872/1660 train_time:308556ms step_avg:353.85ms
+step:873/1660 train_time:308909ms step_avg:353.85ms
+step:874/1660 train_time:309266ms step_avg:353.85ms
+step:875/1660 train_time:309618ms step_avg:353.85ms
+step:875/1660 val_loss:3.5119 train_time:309919ms step_avg:354.19ms
+step:876/1660 train_time:310202ms step_avg:354.11ms
+step:877/1660 train_time:310500ms step_avg:354.05ms
+step:878/1660 train_time:310838ms step_avg:354.03ms
+step:879/1660 train_time:311199ms step_avg:354.04ms
+step:880/1660 train_time:311553ms step_avg:354.04ms
+step:881/1660 train_time:311917ms step_avg:354.05ms
+step:882/1660 train_time:312261ms step_avg:354.04ms
+step:883/1660 train_time:312612ms step_avg:354.03ms
+step:884/1660 train_time:312965ms step_avg:354.03ms
+step:885/1660 train_time:313318ms step_avg:354.03ms
+step:886/1660 train_time:313672ms step_avg:354.03ms
+step:887/1660 train_time:314031ms step_avg:354.04ms
+step:888/1660 train_time:314382ms step_avg:354.03ms
+step:889/1660 train_time:314732ms step_avg:354.03ms
+step:890/1660 train_time:315104ms step_avg:354.05ms
+step:891/1660 train_time:315443ms step_avg:354.03ms
+step:892/1660 train_time:315792ms step_avg:354.03ms
+step:893/1660 train_time:316145ms step_avg:354.03ms
+step:894/1660 train_time:316510ms step_avg:354.04ms
+step:895/1660 train_time:316853ms step_avg:354.03ms
+step:896/1660 train_time:317208ms step_avg:354.03ms
+step:897/1660 train_time:317561ms step_avg:354.03ms
+step:898/1660 train_time:317919ms step_avg:354.03ms
+step:899/1660 train_time:318271ms step_avg:354.03ms
+step:900/1660 train_time:318625ms step_avg:354.03ms
+step:901/1660 train_time:318979ms step_avg:354.03ms
+step:902/1660 train_time:319345ms step_avg:354.04ms
+step:903/1660 train_time:319690ms step_avg:354.03ms
+step:904/1660 train_time:320048ms step_avg:354.04ms
+step:905/1660 train_time:320395ms step_avg:354.03ms
+step:906/1660 train_time:320749ms step_avg:354.03ms
+step:907/1660 train_time:321112ms step_avg:354.04ms
+step:908/1660 train_time:321457ms step_avg:354.03ms
+step:909/1660 train_time:321811ms step_avg:354.03ms
+step:910/1660 train_time:322166ms step_avg:354.03ms
+step:911/1660 train_time:322518ms step_avg:354.03ms
+step:912/1660 train_time:322877ms step_avg:354.03ms
+step:913/1660 train_time:323228ms step_avg:354.03ms
+step:914/1660 train_time:323581ms step_avg:354.03ms
+step:915/1660 train_time:323931ms step_avg:354.02ms
+step:916/1660 train_time:324287ms step_avg:354.03ms
+step:917/1660 train_time:324640ms step_avg:354.02ms
+step:918/1660 train_time:324992ms step_avg:354.02ms
+step:919/1660 train_time:325363ms step_avg:354.04ms
+step:920/1660 train_time:325699ms step_avg:354.02ms
+step:921/1660 train_time:326053ms step_avg:354.02ms
+step:922/1660 train_time:326420ms step_avg:354.03ms
+step:923/1660 train_time:326764ms step_avg:354.02ms
+step:924/1660 train_time:327119ms step_avg:354.02ms
+step:925/1660 train_time:327471ms step_avg:354.02ms
+step:926/1660 train_time:327821ms step_avg:354.02ms
+step:927/1660 train_time:328182ms step_avg:354.03ms
+step:928/1660 train_time:328528ms step_avg:354.02ms
+step:929/1660 train_time:328881ms step_avg:354.02ms
+step:930/1660 train_time:329234ms step_avg:354.02ms
+step:931/1660 train_time:329596ms step_avg:354.02ms
+step:932/1660 train_time:329955ms step_avg:354.03ms
+step:933/1660 train_time:330299ms step_avg:354.02ms
+step:934/1660 train_time:330651ms step_avg:354.02ms
+step:935/1660 train_time:331013ms step_avg:354.02ms
+step:936/1660 train_time:331361ms step_avg:354.02ms
+step:937/1660 train_time:331713ms step_avg:354.02ms
+step:938/1660 train_time:332066ms step_avg:354.02ms
+step:939/1660 train_time:332420ms step_avg:354.01ms
+step:940/1660 train_time:332773ms step_avg:354.01ms
+step:941/1660 train_time:333129ms step_avg:354.02ms
+step:942/1660 train_time:333481ms step_avg:354.01ms
+step:943/1660 train_time:333835ms step_avg:354.01ms
+step:944/1660 train_time:334188ms step_avg:354.01ms
+step:945/1660 train_time:334543ms step_avg:354.01ms
+step:946/1660 train_time:334900ms step_avg:354.02ms
+step:947/1660 train_time:335254ms step_avg:354.02ms
+step:948/1660 train_time:335603ms step_avg:354.01ms
+step:949/1660 train_time:335957ms step_avg:354.01ms
+step:950/1660 train_time:336311ms step_avg:354.01ms
+step:951/1660 train_time:336664ms step_avg:354.01ms
+step:952/1660 train_time:337019ms step_avg:354.01ms
+step:953/1660 train_time:337371ms step_avg:354.01ms
+step:954/1660 train_time:337725ms step_avg:354.01ms
+step:955/1660 train_time:338090ms step_avg:354.02ms
+step:956/1660 train_time:338435ms step_avg:354.01ms
+step:957/1660 train_time:338788ms step_avg:354.01ms
+step:958/1660 train_time:339143ms step_avg:354.01ms
+step:959/1660 train_time:339498ms step_avg:354.01ms
+step:960/1660 train_time:339852ms step_avg:354.01ms
+step:961/1660 train_time:340204ms step_avg:354.01ms
+step:962/1660 train_time:340558ms step_avg:354.01ms
+step:963/1660 train_time:340912ms step_avg:354.01ms
+step:964/1660 train_time:341267ms step_avg:354.01ms
+step:965/1660 train_time:341618ms step_avg:354.01ms
+step:966/1660 train_time:341973ms step_avg:354.01ms
+step:967/1660 train_time:342329ms step_avg:354.01ms
+step:968/1660 train_time:342693ms step_avg:354.02ms
+step:969/1660 train_time:343045ms step_avg:354.02ms
+step:970/1660 train_time:343397ms step_avg:354.02ms
+step:971/1660 train_time:343743ms step_avg:354.01ms
+step:972/1660 train_time:344096ms step_avg:354.01ms
+step:973/1660 train_time:344449ms step_avg:354.01ms
+step:974/1660 train_time:344803ms step_avg:354.01ms
+step:975/1660 train_time:345157ms step_avg:354.01ms
+step:976/1660 train_time:345509ms step_avg:354.01ms
+step:977/1660 train_time:345867ms step_avg:354.01ms
+step:978/1660 train_time:346221ms step_avg:354.01ms
+step:979/1660 train_time:346575ms step_avg:354.01ms
+step:980/1660 train_time:346928ms step_avg:354.01ms
+step:981/1660 train_time:347283ms step_avg:354.01ms
+step:982/1660 train_time:347636ms step_avg:354.01ms
+step:983/1660 train_time:347991ms step_avg:354.01ms
+step:984/1660 train_time:348344ms step_avg:354.01ms
+step:985/1660 train_time:348696ms step_avg:354.01ms
+step:986/1660 train_time:349051ms step_avg:354.01ms
+step:987/1660 train_time:349405ms step_avg:354.01ms
+step:988/1660 train_time:349759ms step_avg:354.01ms
+step:989/1660 train_time:350119ms step_avg:354.01ms
+step:990/1660 train_time:350468ms step_avg:354.01ms
+step:991/1660 train_time:350821ms step_avg:354.01ms
+step:992/1660 train_time:351179ms step_avg:354.01ms
+step:993/1660 train_time:351529ms step_avg:354.01ms
+step:994/1660 train_time:351884ms step_avg:354.01ms
+step:995/1660 train_time:352241ms step_avg:354.01ms
+step:996/1660 train_time:352596ms step_avg:354.01ms
+step:997/1660 train_time:352945ms step_avg:354.01ms
+step:998/1660 train_time:353300ms step_avg:354.01ms
+step:999/1660 train_time:353652ms step_avg:354.01ms
+step:1000/1660 train_time:354007ms step_avg:354.01ms
+step:1000/1660 val_loss:3.4613 train_time:354307ms step_avg:354.31ms
+step:1001/1660 train_time:354603ms step_avg:354.25ms
+step:1002/1660 train_time:354974ms step_avg:354.27ms
+step:1003/1660 train_time:355324ms step_avg:354.26ms
+step:1004/1660 train_time:355674ms step_avg:354.26ms
+step:1005/1660 train_time:356028ms step_avg:354.26ms
+step:1006/1660 train_time:356381ms step_avg:354.26ms
+step:1007/1660 train_time:356733ms step_avg:354.25ms
+step:1008/1660 train_time:357089ms step_avg:354.25ms
+step:1009/1660 train_time:357444ms step_avg:354.26ms
+step:1010/1660 train_time:357797ms step_avg:354.25ms
+step:1011/1660 train_time:358151ms step_avg:354.25ms
+step:1012/1660 train_time:358506ms step_avg:354.25ms
+step:1013/1660 train_time:358856ms step_avg:354.25ms
+step:1014/1660 train_time:359215ms step_avg:354.26ms
+step:1015/1660 train_time:359567ms step_avg:354.25ms
+step:1016/1660 train_time:359922ms step_avg:354.25ms
+step:1017/1660 train_time:360274ms step_avg:354.25ms
+step:1018/1660 train_time:360626ms step_avg:354.25ms
+step:1019/1660 train_time:360978ms step_avg:354.25ms
+step:1020/1660 train_time:361336ms step_avg:354.25ms
+step:1021/1660 train_time:361688ms step_avg:354.25ms
+step:1022/1660 train_time:362043ms step_avg:354.25ms
+step:1023/1660 train_time:362413ms step_avg:354.26ms
+step:1024/1660 train_time:362750ms step_avg:354.25ms
+step:1025/1660 train_time:363103ms step_avg:354.25ms
+step:1026/1660 train_time:363460ms step_avg:354.25ms
+step:1027/1660 train_time:363812ms step_avg:354.25ms
+step:1028/1660 train_time:364165ms step_avg:354.25ms
+step:1029/1660 train_time:364532ms step_avg:354.26ms
+step:1030/1660 train_time:364883ms step_avg:354.26ms
+step:1031/1660 train_time:365226ms step_avg:354.24ms
+step:1032/1660 train_time:365579ms step_avg:354.24ms
+step:1033/1660 train_time:365934ms step_avg:354.24ms
+step:1034/1660 train_time:366286ms step_avg:354.24ms
+step:1035/1660 train_time:366643ms step_avg:354.24ms
+step:1036/1660 train_time:366997ms step_avg:354.24ms
+step:1037/1660 train_time:367349ms step_avg:354.24ms
+step:1038/1660 train_time:367703ms step_avg:354.24ms
+step:1039/1660 train_time:368057ms step_avg:354.24ms
+step:1040/1660 train_time:368416ms step_avg:354.25ms
+step:1041/1660 train_time:368763ms step_avg:354.24ms
+step:1042/1660 train_time:369118ms step_avg:354.24ms
+step:1043/1660 train_time:369472ms step_avg:354.24ms
+step:1044/1660 train_time:369835ms step_avg:354.25ms
+step:1045/1660 train_time:370180ms step_avg:354.24ms
+step:1046/1660 train_time:370538ms step_avg:354.24ms
+step:1047/1660 train_time:370887ms step_avg:354.24ms
+step:1048/1660 train_time:371243ms step_avg:354.24ms
+step:1049/1660 train_time:371596ms step_avg:354.24ms
+step:1050/1660 train_time:371954ms step_avg:354.24ms
+step:1051/1660 train_time:372305ms step_avg:354.24ms
+step:1052/1660 train_time:372659ms step_avg:354.24ms
+step:1053/1660 train_time:373011ms step_avg:354.24ms
+step:1054/1660 train_time:373364ms step_avg:354.24ms
+step:1055/1660 train_time:373719ms step_avg:354.24ms
+step:1056/1660 train_time:374072ms step_avg:354.24ms
+step:1057/1660 train_time:374432ms step_avg:354.24ms
+step:1058/1660 train_time:374782ms step_avg:354.24ms
+step:1059/1660 train_time:375138ms step_avg:354.24ms
+step:1060/1660 train_time:375498ms step_avg:354.24ms
+step:1061/1660 train_time:375847ms step_avg:354.24ms
+step:1062/1660 train_time:376200ms step_avg:354.24ms
+step:1063/1660 train_time:376556ms step_avg:354.24ms
+step:1064/1660 train_time:376908ms step_avg:354.24ms
+step:1065/1660 train_time:377263ms step_avg:354.24ms
+step:1066/1660 train_time:377617ms step_avg:354.24ms
+step:1067/1660 train_time:377979ms step_avg:354.24ms
+step:1068/1660 train_time:378332ms step_avg:354.24ms
+step:1069/1660 train_time:378685ms step_avg:354.24ms
+step:1070/1660 train_time:379044ms step_avg:354.25ms
+step:1071/1660 train_time:379398ms step_avg:354.25ms
+step:1072/1660 train_time:379750ms step_avg:354.24ms
+step:1073/1660 train_time:380093ms step_avg:354.23ms
+step:1074/1660 train_time:380443ms step_avg:354.23ms
+step:1075/1660 train_time:380799ms step_avg:354.23ms
+step:1076/1660 train_time:381156ms step_avg:354.23ms
+step:1077/1660 train_time:381509ms step_avg:354.23ms
+step:1078/1660 train_time:381862ms step_avg:354.23ms
+step:1079/1660 train_time:382225ms step_avg:354.24ms
+step:1080/1660 train_time:382568ms step_avg:354.23ms
+step:1081/1660 train_time:382919ms step_avg:354.23ms
+step:1082/1660 train_time:383273ms step_avg:354.23ms
+step:1083/1660 train_time:383630ms step_avg:354.23ms
+step:1084/1660 train_time:383981ms step_avg:354.23ms
+step:1085/1660 train_time:384337ms step_avg:354.23ms
+step:1086/1660 train_time:384689ms step_avg:354.23ms
+step:1087/1660 train_time:385045ms step_avg:354.23ms
+step:1088/1660 train_time:385409ms step_avg:354.24ms
+step:1089/1660 train_time:385756ms step_avg:354.23ms
+step:1090/1660 train_time:386114ms step_avg:354.23ms
+step:1091/1660 train_time:386462ms step_avg:354.23ms
+step:1092/1660 train_time:386821ms step_avg:354.23ms
+step:1093/1660 train_time:387183ms step_avg:354.24ms
+step:1094/1660 train_time:387527ms step_avg:354.23ms
+step:1095/1660 train_time:387879ms step_avg:354.23ms
+step:1096/1660 train_time:388246ms step_avg:354.24ms
+step:1097/1660 train_time:388589ms step_avg:354.23ms
+step:1098/1660 train_time:388960ms step_avg:354.24ms
+step:1099/1660 train_time:389311ms step_avg:354.24ms
+step:1100/1660 train_time:389660ms step_avg:354.24ms
+step:1101/1660 train_time:390015ms step_avg:354.24ms
+step:1102/1660 train_time:390376ms step_avg:354.24ms
+step:1103/1660 train_time:390718ms step_avg:354.23ms
+step:1104/1660 train_time:391068ms step_avg:354.23ms
+step:1105/1660 train_time:391421ms step_avg:354.23ms
+step:1106/1660 train_time:391774ms step_avg:354.23ms
+step:1107/1660 train_time:392130ms step_avg:354.23ms
+step:1108/1660 train_time:392496ms step_avg:354.24ms
+step:1109/1660 train_time:392848ms step_avg:354.24ms
+step:1110/1660 train_time:393210ms step_avg:354.24ms
+step:1111/1660 train_time:393567ms step_avg:354.25ms
+step:1112/1660 train_time:393920ms step_avg:354.24ms
+step:1113/1660 train_time:394260ms step_avg:354.23ms
+step:1114/1660 train_time:394621ms step_avg:354.24ms
+step:1115/1660 train_time:394974ms step_avg:354.24ms
+step:1116/1660 train_time:395337ms step_avg:354.24ms
+step:1117/1660 train_time:395700ms step_avg:354.25ms
+step:1118/1660 train_time:396058ms step_avg:354.26ms
+step:1119/1660 train_time:396404ms step_avg:354.25ms
+step:1120/1660 train_time:396755ms step_avg:354.25ms
+step:1121/1660 train_time:397112ms step_avg:354.25ms
+step:1122/1660 train_time:397471ms step_avg:354.25ms
+step:1123/1660 train_time:397831ms step_avg:354.26ms
+step:1124/1660 train_time:398183ms step_avg:354.26ms
+step:1125/1660 train_time:398532ms step_avg:354.25ms
+step:1125/1660 val_loss:3.4084 train_time:398827ms step_avg:354.51ms
+step:1126/1660 train_time:399114ms step_avg:354.45ms
+step:1127/1660 train_time:399476ms step_avg:354.46ms
+step:1128/1660 train_time:399826ms step_avg:354.46ms
+step:1129/1660 train_time:400172ms step_avg:354.45ms
+step:1130/1660 train_time:400534ms step_avg:354.46ms
+step:1131/1660 train_time:400880ms step_avg:354.45ms
+step:1132/1660 train_time:401247ms step_avg:354.46ms
+step:1133/1660 train_time:401601ms step_avg:354.46ms
+step:1134/1660 train_time:401956ms step_avg:354.46ms
+step:1135/1660 train_time:402309ms step_avg:354.46ms
+step:1136/1660 train_time:402669ms step_avg:354.46ms
+step:1137/1660 train_time:403018ms step_avg:354.46ms
+step:1138/1660 train_time:403375ms step_avg:354.46ms
+step:1139/1660 train_time:403724ms step_avg:354.45ms
+step:1140/1660 train_time:404079ms step_avg:354.46ms
+step:1141/1660 train_time:404435ms step_avg:354.46ms
+step:1142/1660 train_time:404796ms step_avg:354.46ms
+step:1143/1660 train_time:405144ms step_avg:354.46ms
+step:1144/1660 train_time:405515ms step_avg:354.47ms
+step:1145/1660 train_time:405862ms step_avg:354.47ms
+step:1146/1660 train_time:406221ms step_avg:354.47ms
+step:1147/1660 train_time:406572ms step_avg:354.47ms
+step:1148/1660 train_time:406936ms step_avg:354.47ms
+step:1149/1660 train_time:407282ms step_avg:354.47ms
+step:1150/1660 train_time:407635ms step_avg:354.47ms
+step:1151/1660 train_time:407997ms step_avg:354.47ms
+step:1152/1660 train_time:408378ms step_avg:354.49ms
+step:1153/1660 train_time:408718ms step_avg:354.48ms
+step:1154/1660 train_time:409066ms step_avg:354.48ms
+step:1155/1660 train_time:409425ms step_avg:354.48ms
+step:1156/1660 train_time:409778ms step_avg:354.48ms
+step:1157/1660 train_time:410125ms step_avg:354.47ms
+step:1158/1660 train_time:410480ms step_avg:354.47ms
+step:1159/1660 train_time:410837ms step_avg:354.48ms
+step:1160/1660 train_time:411203ms step_avg:354.49ms
+step:1161/1660 train_time:411550ms step_avg:354.48ms
+step:1162/1660 train_time:411904ms step_avg:354.48ms
+step:1163/1660 train_time:412274ms step_avg:354.49ms
+step:1164/1660 train_time:412622ms step_avg:354.49ms
+step:1165/1660 train_time:412978ms step_avg:354.49ms
+step:1166/1660 train_time:413338ms step_avg:354.49ms
+step:1167/1660 train_time:413693ms step_avg:354.49ms
+step:1168/1660 train_time:414043ms step_avg:354.49ms
+step:1169/1660 train_time:414401ms step_avg:354.49ms
+step:1170/1660 train_time:414761ms step_avg:354.50ms
+step:1171/1660 train_time:415115ms step_avg:354.50ms
+step:1172/1660 train_time:415493ms step_avg:354.52ms
+step:1173/1660 train_time:415823ms step_avg:354.50ms
+step:1174/1660 train_time:416177ms step_avg:354.49ms
+step:1175/1660 train_time:416536ms step_avg:354.50ms
+step:1176/1660 train_time:416893ms step_avg:354.50ms
+step:1177/1660 train_time:417263ms step_avg:354.51ms
+step:1178/1660 train_time:417617ms step_avg:354.51ms
+step:1179/1660 train_time:417960ms step_avg:354.50ms
+step:1180/1660 train_time:418324ms step_avg:354.51ms
+step:1181/1660 train_time:418674ms step_avg:354.51ms
+step:1182/1660 train_time:419037ms step_avg:354.52ms
+step:1183/1660 train_time:419389ms step_avg:354.51ms
+step:1184/1660 train_time:419746ms step_avg:354.51ms
+step:1185/1660 train_time:420113ms step_avg:354.53ms
+step:1186/1660 train_time:420461ms step_avg:354.52ms
+step:1187/1660 train_time:420809ms step_avg:354.51ms
+step:1188/1660 train_time:421159ms step_avg:354.51ms
+step:1189/1660 train_time:421520ms step_avg:354.52ms
+step:1190/1660 train_time:421882ms step_avg:354.52ms
+step:1191/1660 train_time:422229ms step_avg:354.52ms
+step:1192/1660 train_time:422587ms step_avg:354.52ms
+step:1193/1660 train_time:422940ms step_avg:354.52ms
+step:1194/1660 train_time:423294ms step_avg:354.52ms
+step:1195/1660 train_time:423650ms step_avg:354.52ms
+step:1196/1660 train_time:424014ms step_avg:354.53ms
+step:1197/1660 train_time:424364ms step_avg:354.52ms
+step:1198/1660 train_time:424721ms step_avg:354.52ms
+step:1199/1660 train_time:425079ms step_avg:354.53ms
+step:1200/1660 train_time:425439ms step_avg:354.53ms
+step:1201/1660 train_time:425793ms step_avg:354.53ms
+step:1202/1660 train_time:426145ms step_avg:354.53ms
+step:1203/1660 train_time:426498ms step_avg:354.53ms
+step:1204/1660 train_time:426861ms step_avg:354.54ms
+step:1205/1660 train_time:427215ms step_avg:354.54ms
+step:1206/1660 train_time:427574ms step_avg:354.54ms
+step:1207/1660 train_time:427929ms step_avg:354.54ms
+step:1208/1660 train_time:428282ms step_avg:354.54ms
+step:1209/1660 train_time:428635ms step_avg:354.54ms
+step:1210/1660 train_time:429009ms step_avg:354.55ms
+step:1211/1660 train_time:429352ms step_avg:354.54ms
+step:1212/1660 train_time:429708ms step_avg:354.54ms
+step:1213/1660 train_time:430057ms step_avg:354.54ms
+step:1214/1660 train_time:430420ms step_avg:354.55ms
+step:1215/1660 train_time:430770ms step_avg:354.54ms
+step:1216/1660 train_time:431124ms step_avg:354.54ms
+step:1217/1660 train_time:431490ms step_avg:354.55ms
+step:1218/1660 train_time:431840ms step_avg:354.55ms
+step:1219/1660 train_time:432199ms step_avg:354.55ms
+step:1220/1660 train_time:432546ms step_avg:354.55ms
+step:1221/1660 train_time:432906ms step_avg:354.55ms
+step:1222/1660 train_time:433264ms step_avg:354.55ms
+step:1223/1660 train_time:433615ms step_avg:354.55ms
+step:1224/1660 train_time:433973ms step_avg:354.55ms
+step:1225/1660 train_time:434325ms step_avg:354.55ms
+step:1226/1660 train_time:434692ms step_avg:354.56ms
+step:1227/1660 train_time:435040ms step_avg:354.56ms
+step:1228/1660 train_time:435394ms step_avg:354.56ms
+step:1229/1660 train_time:435752ms step_avg:354.56ms
+step:1230/1660 train_time:436119ms step_avg:354.57ms
+step:1231/1660 train_time:436463ms step_avg:354.56ms
+step:1232/1660 train_time:436824ms step_avg:354.56ms
+step:1233/1660 train_time:437181ms step_avg:354.57ms
+step:1234/1660 train_time:437533ms step_avg:354.57ms
+step:1235/1660 train_time:437886ms step_avg:354.56ms
+step:1236/1660 train_time:438243ms step_avg:354.57ms
+step:1237/1660 train_time:438606ms step_avg:354.57ms
+step:1238/1660 train_time:438956ms step_avg:354.57ms
+step:1239/1660 train_time:439307ms step_avg:354.57ms
+step:1240/1660 train_time:439653ms step_avg:354.56ms
+step:1241/1660 train_time:440013ms step_avg:354.56ms
+step:1242/1660 train_time:440378ms step_avg:354.57ms
+step:1243/1660 train_time:440726ms step_avg:354.57ms
+step:1244/1660 train_time:441084ms step_avg:354.57ms
+step:1245/1660 train_time:441439ms step_avg:354.57ms
+step:1246/1660 train_time:441793ms step_avg:354.57ms
+step:1247/1660 train_time:442144ms step_avg:354.57ms
+step:1248/1660 train_time:442499ms step_avg:354.57ms
+step:1249/1660 train_time:442859ms step_avg:354.57ms
+step:1250/1660 train_time:443216ms step_avg:354.57ms
+step:1250/1660 val_loss:3.3708 train_time:443515ms step_avg:354.81ms
+step:1251/1660 train_time:443812ms step_avg:354.77ms
+step:1252/1660 train_time:444083ms step_avg:354.70ms
+step:1253/1660 train_time:444432ms step_avg:354.69ms
+step:1254/1660 train_time:444788ms step_avg:354.70ms
+step:1255/1660 train_time:445146ms step_avg:354.70ms
+step:1256/1660 train_time:445513ms step_avg:354.71ms
+step:1257/1660 train_time:445865ms step_avg:354.71ms
+step:1258/1660 train_time:446215ms step_avg:354.70ms
+step:1259/1660 train_time:446573ms step_avg:354.70ms
+step:1260/1660 train_time:446927ms step_avg:354.70ms
+step:1261/1660 train_time:447279ms step_avg:354.70ms
+step:1262/1660 train_time:447636ms step_avg:354.70ms
+step:1263/1660 train_time:447991ms step_avg:354.70ms
+step:1264/1660 train_time:448348ms step_avg:354.71ms
+step:1265/1660 train_time:448712ms step_avg:354.71ms
+step:1266/1660 train_time:449067ms step_avg:354.71ms
+step:1267/1660 train_time:449419ms step_avg:354.71ms
+step:1268/1660 train_time:449774ms step_avg:354.71ms
+step:1269/1660 train_time:450127ms step_avg:354.71ms
+step:1270/1660 train_time:450477ms step_avg:354.71ms
+step:1271/1660 train_time:450839ms step_avg:354.71ms
+step:1272/1660 train_time:451196ms step_avg:354.71ms
+step:1273/1660 train_time:451550ms step_avg:354.71ms
+step:1274/1660 train_time:451906ms step_avg:354.71ms
+step:1275/1660 train_time:452263ms step_avg:354.72ms
+step:1276/1660 train_time:452621ms step_avg:354.72ms
+step:1277/1660 train_time:452964ms step_avg:354.71ms
+step:1278/1660 train_time:453338ms step_avg:354.72ms
+step:1279/1660 train_time:453700ms step_avg:354.73ms
+step:1280/1660 train_time:454047ms step_avg:354.72ms
+step:1281/1660 train_time:454394ms step_avg:354.72ms
+step:1282/1660 train_time:454765ms step_avg:354.73ms
+step:1283/1660 train_time:455121ms step_avg:354.73ms
+step:1284/1660 train_time:455469ms step_avg:354.73ms
+step:1285/1660 train_time:455823ms step_avg:354.73ms
+step:1286/1660 train_time:456176ms step_avg:354.72ms
+step:1287/1660 train_time:456523ms step_avg:354.72ms
+step:1288/1660 train_time:456881ms step_avg:354.72ms
+step:1289/1660 train_time:457244ms step_avg:354.73ms
+step:1290/1660 train_time:457599ms step_avg:354.73ms
+step:1291/1660 train_time:457956ms step_avg:354.73ms
+step:1292/1660 train_time:458313ms step_avg:354.73ms
+step:1293/1660 train_time:458658ms step_avg:354.72ms
+step:1294/1660 train_time:459014ms step_avg:354.73ms
+step:1295/1660 train_time:459370ms step_avg:354.73ms
+step:1296/1660 train_time:459736ms step_avg:354.73ms
+step:1297/1660 train_time:460081ms step_avg:354.73ms
+step:1298/1660 train_time:460443ms step_avg:354.73ms
+step:1299/1660 train_time:460797ms step_avg:354.73ms
+step:1300/1660 train_time:461162ms step_avg:354.74ms
+step:1301/1660 train_time:461503ms step_avg:354.73ms
+step:1302/1660 train_time:461861ms step_avg:354.73ms
+step:1303/1660 train_time:462215ms step_avg:354.73ms
+step:1304/1660 train_time:462569ms step_avg:354.73ms
+step:1305/1660 train_time:462927ms step_avg:354.73ms
+step:1306/1660 train_time:463281ms step_avg:354.73ms
+step:1307/1660 train_time:463640ms step_avg:354.74ms
+step:1308/1660 train_time:463993ms step_avg:354.74ms
+step:1309/1660 train_time:464348ms step_avg:354.74ms
+step:1310/1660 train_time:464704ms step_avg:354.74ms
+step:1311/1660 train_time:465070ms step_avg:354.74ms
+step:1312/1660 train_time:465413ms step_avg:354.74ms
+step:1313/1660 train_time:465770ms step_avg:354.74ms
+step:1314/1660 train_time:466127ms step_avg:354.74ms
+step:1315/1660 train_time:466496ms step_avg:354.75ms
+step:1316/1660 train_time:466836ms step_avg:354.74ms
+step:1317/1660 train_time:467190ms step_avg:354.74ms
+step:1318/1660 train_time:467559ms step_avg:354.75ms
+step:1319/1660 train_time:467908ms step_avg:354.74ms
+step:1320/1660 train_time:468260ms step_avg:354.74ms
+step:1321/1660 train_time:468613ms step_avg:354.74ms
+step:1322/1660 train_time:468968ms step_avg:354.74ms
+step:1323/1660 train_time:469334ms step_avg:354.75ms
+step:1324/1660 train_time:469689ms step_avg:354.75ms
+step:1325/1660 train_time:470044ms step_avg:354.75ms
+step:1326/1660 train_time:470391ms step_avg:354.74ms
+step:1327/1660 train_time:470745ms step_avg:354.74ms
+step:1328/1660 train_time:471101ms step_avg:354.74ms
+step:1329/1660 train_time:471473ms step_avg:354.76ms
+step:1330/1660 train_time:471824ms step_avg:354.75ms
+step:1331/1660 train_time:472173ms step_avg:354.75ms
+step:1332/1660 train_time:472532ms step_avg:354.75ms
+step:1333/1660 train_time:472898ms step_avg:354.76ms
+step:1334/1660 train_time:473238ms step_avg:354.75ms
+step:1335/1660 train_time:473595ms step_avg:354.75ms
+step:1336/1660 train_time:473948ms step_avg:354.75ms
+step:1337/1660 train_time:474311ms step_avg:354.76ms
+step:1338/1660 train_time:474669ms step_avg:354.76ms
+step:1339/1660 train_time:475018ms step_avg:354.76ms
+step:1340/1660 train_time:475371ms step_avg:354.75ms
+step:1341/1660 train_time:475731ms step_avg:354.76ms
+step:1342/1660 train_time:476081ms step_avg:354.76ms
+step:1343/1660 train_time:476436ms step_avg:354.75ms
+step:1344/1660 train_time:476792ms step_avg:354.76ms
+step:1345/1660 train_time:477156ms step_avg:354.76ms
+step:1346/1660 train_time:477502ms step_avg:354.76ms
+step:1347/1660 train_time:477856ms step_avg:354.76ms
+step:1348/1660 train_time:478211ms step_avg:354.76ms
+step:1349/1660 train_time:478572ms step_avg:354.76ms
+step:1350/1660 train_time:478919ms step_avg:354.76ms
+step:1351/1660 train_time:479275ms step_avg:354.76ms
+step:1352/1660 train_time:479632ms step_avg:354.76ms
+step:1353/1660 train_time:479986ms step_avg:354.76ms
+step:1354/1660 train_time:480345ms step_avg:354.76ms
+step:1355/1660 train_time:480702ms step_avg:354.76ms
+step:1356/1660 train_time:481053ms step_avg:354.76ms
+step:1357/1660 train_time:481408ms step_avg:354.76ms
+step:1358/1660 train_time:481773ms step_avg:354.77ms
+step:1359/1660 train_time:482119ms step_avg:354.76ms
+step:1360/1660 train_time:482475ms step_avg:354.76ms
+step:1361/1660 train_time:482831ms step_avg:354.76ms
+step:1362/1660 train_time:483189ms step_avg:354.76ms
+step:1363/1660 train_time:483550ms step_avg:354.77ms
+step:1364/1660 train_time:483896ms step_avg:354.76ms
+step:1365/1660 train_time:484254ms step_avg:354.76ms
+step:1366/1660 train_time:484608ms step_avg:354.76ms
+step:1367/1660 train_time:484964ms step_avg:354.77ms
+step:1368/1660 train_time:485318ms step_avg:354.76ms
+step:1369/1660 train_time:485675ms step_avg:354.77ms
+step:1370/1660 train_time:486028ms step_avg:354.76ms
+step:1371/1660 train_time:486385ms step_avg:354.77ms
+step:1372/1660 train_time:486739ms step_avg:354.77ms
+step:1373/1660 train_time:487096ms step_avg:354.77ms
+step:1374/1660 train_time:487451ms step_avg:354.77ms
+step:1375/1660 train_time:487807ms step_avg:354.77ms
+step:1375/1660 val_loss:3.3359 train_time:488108ms step_avg:354.99ms
+step:1376/1660 train_time:488391ms step_avg:354.94ms
+step:1377/1660 train_time:488665ms step_avg:354.88ms
+step:1378/1660 train_time:489021ms step_avg:354.88ms
+step:1379/1660 train_time:489378ms step_avg:354.88ms
+step:1380/1660 train_time:489732ms step_avg:354.88ms
+step:1381/1660 train_time:490095ms step_avg:354.88ms
+step:1382/1660 train_time:490443ms step_avg:354.88ms
+step:1383/1660 train_time:490798ms step_avg:354.88ms
+step:1384/1660 train_time:491153ms step_avg:354.88ms
+step:1385/1660 train_time:491511ms step_avg:354.88ms
+step:1386/1660 train_time:491867ms step_avg:354.88ms
+step:1387/1660 train_time:492220ms step_avg:354.88ms
+step:1388/1660 train_time:492583ms step_avg:354.89ms
+step:1389/1660 train_time:492932ms step_avg:354.88ms
+step:1390/1660 train_time:493286ms step_avg:354.88ms
+step:1391/1660 train_time:493643ms step_avg:354.88ms
+step:1392/1660 train_time:493997ms step_avg:354.88ms
+step:1393/1660 train_time:494367ms step_avg:354.89ms
+step:1394/1660 train_time:494722ms step_avg:354.89ms
+step:1395/1660 train_time:495078ms step_avg:354.89ms
+step:1396/1660 train_time:495429ms step_avg:354.89ms
+step:1397/1660 train_time:495773ms step_avg:354.88ms
+step:1398/1660 train_time:496127ms step_avg:354.88ms
+step:1399/1660 train_time:496485ms step_avg:354.89ms
+step:1400/1660 train_time:496847ms step_avg:354.89ms
+step:1401/1660 train_time:497206ms step_avg:354.89ms
+step:1402/1660 train_time:497552ms step_avg:354.89ms
+step:1403/1660 train_time:497924ms step_avg:354.90ms
+step:1404/1660 train_time:498263ms step_avg:354.89ms
+step:1405/1660 train_time:498616ms step_avg:354.89ms
+step:1406/1660 train_time:498976ms step_avg:354.89ms
+step:1407/1660 train_time:499327ms step_avg:354.89ms
+step:1408/1660 train_time:499692ms step_avg:354.90ms
+step:1409/1660 train_time:500054ms step_avg:354.90ms
+step:1410/1660 train_time:500412ms step_avg:354.90ms
+step:1411/1660 train_time:500751ms step_avg:354.89ms
+step:1412/1660 train_time:501112ms step_avg:354.90ms
+step:1413/1660 train_time:501462ms step_avg:354.89ms
+step:1414/1660 train_time:501818ms step_avg:354.89ms
+step:1415/1660 train_time:502172ms step_avg:354.89ms
+step:1416/1660 train_time:502532ms step_avg:354.90ms
+step:1417/1660 train_time:502890ms step_avg:354.90ms
+step:1418/1660 train_time:503242ms step_avg:354.90ms
+step:1419/1660 train_time:503602ms step_avg:354.90ms
+step:1420/1660 train_time:503966ms step_avg:354.91ms
+step:1421/1660 train_time:504310ms step_avg:354.90ms
+step:1422/1660 train_time:504667ms step_avg:354.90ms
+step:1423/1660 train_time:505022ms step_avg:354.90ms
+step:1424/1660 train_time:505378ms step_avg:354.90ms
+step:1425/1660 train_time:505730ms step_avg:354.90ms
+step:1426/1660 train_time:506091ms step_avg:354.90ms
+step:1427/1660 train_time:506449ms step_avg:354.90ms
+step:1428/1660 train_time:506801ms step_avg:354.90ms
+step:1429/1660 train_time:507154ms step_avg:354.90ms
+step:1430/1660 train_time:507512ms step_avg:354.90ms
+step:1431/1660 train_time:507875ms step_avg:354.91ms
+step:1432/1660 train_time:508225ms step_avg:354.91ms
+step:1433/1660 train_time:508579ms step_avg:354.91ms
+step:1434/1660 train_time:508934ms step_avg:354.91ms
+step:1435/1660 train_time:509291ms step_avg:354.91ms
+step:1436/1660 train_time:509644ms step_avg:354.91ms
+step:1437/1660 train_time:510003ms step_avg:354.91ms
+step:1438/1660 train_time:510366ms step_avg:354.91ms
+step:1439/1660 train_time:510709ms step_avg:354.91ms
+step:1440/1660 train_time:511064ms step_avg:354.91ms
+step:1441/1660 train_time:511419ms step_avg:354.91ms
+step:1442/1660 train_time:511781ms step_avg:354.91ms
+step:1443/1660 train_time:512129ms step_avg:354.91ms
+step:1444/1660 train_time:512483ms step_avg:354.91ms
+step:1445/1660 train_time:512841ms step_avg:354.91ms
+step:1446/1660 train_time:513205ms step_avg:354.91ms
+step:1447/1660 train_time:513549ms step_avg:354.91ms
+step:1448/1660 train_time:513917ms step_avg:354.92ms
+step:1449/1660 train_time:514274ms step_avg:354.92ms
+step:1450/1660 train_time:514620ms step_avg:354.91ms
+step:1451/1660 train_time:514986ms step_avg:354.92ms
+step:1452/1660 train_time:515341ms step_avg:354.92ms
+step:1453/1660 train_time:515701ms step_avg:354.92ms
+step:1454/1660 train_time:516048ms step_avg:354.92ms
+step:1455/1660 train_time:516396ms step_avg:354.91ms
+step:1456/1660 train_time:516754ms step_avg:354.91ms
+step:1457/1660 train_time:517106ms step_avg:354.91ms
+step:1458/1660 train_time:517462ms step_avg:354.91ms
+step:1459/1660 train_time:517824ms step_avg:354.92ms
+step:1460/1660 train_time:518180ms step_avg:354.92ms
+step:1461/1660 train_time:518529ms step_avg:354.91ms
+step:1462/1660 train_time:518886ms step_avg:354.92ms
+step:1463/1660 train_time:519240ms step_avg:354.91ms
+step:1464/1660 train_time:519599ms step_avg:354.92ms
+step:1465/1660 train_time:519953ms step_avg:354.92ms
+step:1466/1660 train_time:520317ms step_avg:354.92ms
+step:1467/1660 train_time:520668ms step_avg:354.92ms
+step:1468/1660 train_time:521038ms step_avg:354.93ms
+step:1469/1660 train_time:521395ms step_avg:354.93ms
+step:1470/1660 train_time:521735ms step_avg:354.92ms
+step:1471/1660 train_time:522088ms step_avg:354.92ms
+step:1472/1660 train_time:522470ms step_avg:354.94ms
+step:1473/1660 train_time:522822ms step_avg:354.94ms
+step:1474/1660 train_time:523174ms step_avg:354.93ms
+step:1475/1660 train_time:523521ms step_avg:354.93ms
+step:1476/1660 train_time:523872ms step_avg:354.93ms
+step:1477/1660 train_time:524224ms step_avg:354.92ms
+step:1478/1660 train_time:524579ms step_avg:354.92ms
+step:1479/1660 train_time:524934ms step_avg:354.92ms
+step:1480/1660 train_time:525295ms step_avg:354.93ms
+step:1481/1660 train_time:525648ms step_avg:354.93ms
+step:1482/1660 train_time:526004ms step_avg:354.93ms
+step:1483/1660 train_time:526364ms step_avg:354.93ms
+step:1484/1660 train_time:526710ms step_avg:354.93ms
+step:1485/1660 train_time:527064ms step_avg:354.93ms
+step:1486/1660 train_time:527418ms step_avg:354.92ms
+step:1487/1660 train_time:527793ms step_avg:354.94ms
+step:1488/1660 train_time:528130ms step_avg:354.93ms
+step:1489/1660 train_time:528484ms step_avg:354.93ms
+step:1490/1660 train_time:528843ms step_avg:354.93ms
+step:1491/1660 train_time:529194ms step_avg:354.93ms
+step:1492/1660 train_time:529549ms step_avg:354.93ms
+step:1493/1660 train_time:529906ms step_avg:354.93ms
+step:1494/1660 train_time:530261ms step_avg:354.93ms
+step:1495/1660 train_time:530616ms step_avg:354.93ms
+step:1496/1660 train_time:530974ms step_avg:354.93ms
+step:1497/1660 train_time:531327ms step_avg:354.93ms
+step:1498/1660 train_time:531686ms step_avg:354.93ms
+step:1499/1660 train_time:532048ms step_avg:354.94ms
+step:1500/1660 train_time:532404ms step_avg:354.94ms
+step:1500/1660 val_loss:3.3054 train_time:532695ms step_avg:355.13ms
+step:1501/1660 train_time:532991ms step_avg:355.09ms
+step:1502/1660 train_time:533350ms step_avg:355.09ms
+step:1503/1660 train_time:533705ms step_avg:355.09ms
+step:1504/1660 train_time:534062ms step_avg:355.09ms
+step:1505/1660 train_time:534416ms step_avg:355.09ms
+step:1506/1660 train_time:534774ms step_avg:355.10ms
+step:1507/1660 train_time:535127ms step_avg:355.09ms
+step:1508/1660 train_time:535487ms step_avg:355.10ms
+step:1509/1660 train_time:535836ms step_avg:355.09ms
+step:1510/1660 train_time:536192ms step_avg:355.09ms
+step:1511/1660 train_time:536548ms step_avg:355.09ms
+step:1512/1660 train_time:536902ms step_avg:355.09ms
+step:1513/1660 train_time:537260ms step_avg:355.10ms
+step:1514/1660 train_time:537616ms step_avg:355.10ms
+step:1515/1660 train_time:537969ms step_avg:355.09ms
+step:1516/1660 train_time:538331ms step_avg:355.10ms
+step:1517/1660 train_time:538679ms step_avg:355.10ms
+step:1518/1660 train_time:539038ms step_avg:355.10ms
+step:1519/1660 train_time:539390ms step_avg:355.10ms
+step:1520/1660 train_time:539748ms step_avg:355.10ms
+step:1521/1660 train_time:540104ms step_avg:355.10ms
+step:1522/1660 train_time:540462ms step_avg:355.10ms
+step:1523/1660 train_time:540814ms step_avg:355.10ms
+step:1524/1660 train_time:541168ms step_avg:355.10ms
+step:1525/1660 train_time:541523ms step_avg:355.10ms
+step:1526/1660 train_time:541880ms step_avg:355.10ms
+step:1527/1660 train_time:542235ms step_avg:355.10ms
+step:1528/1660 train_time:542589ms step_avg:355.10ms
+step:1529/1660 train_time:542952ms step_avg:355.10ms
+step:1530/1660 train_time:543304ms step_avg:355.10ms
+step:1531/1660 train_time:543656ms step_avg:355.10ms
+step:1532/1660 train_time:544011ms step_avg:355.10ms
+step:1533/1660 train_time:544364ms step_avg:355.10ms
+step:1534/1660 train_time:544732ms step_avg:355.11ms
+step:1535/1660 train_time:545096ms step_avg:355.11ms
+step:1536/1660 train_time:545443ms step_avg:355.11ms
+step:1537/1660 train_time:545799ms step_avg:355.11ms
+step:1538/1660 train_time:546150ms step_avg:355.10ms
+step:1539/1660 train_time:546511ms step_avg:355.11ms
+step:1540/1660 train_time:546858ms step_avg:355.10ms
+step:1541/1660 train_time:547212ms step_avg:355.10ms
+step:1542/1660 train_time:547577ms step_avg:355.11ms
+step:1543/1660 train_time:547926ms step_avg:355.10ms
+step:1544/1660 train_time:548278ms step_avg:355.10ms
+step:1545/1660 train_time:548638ms step_avg:355.11ms
+step:1546/1660 train_time:548999ms step_avg:355.11ms
+step:1547/1660 train_time:549347ms step_avg:355.10ms
+step:1548/1660 train_time:549711ms step_avg:355.11ms
+step:1549/1660 train_time:550059ms step_avg:355.11ms
+step:1550/1660 train_time:550419ms step_avg:355.11ms
+step:1551/1660 train_time:550773ms step_avg:355.11ms
+step:1552/1660 train_time:551131ms step_avg:355.11ms
+step:1553/1660 train_time:551494ms step_avg:355.12ms
+step:1554/1660 train_time:551850ms step_avg:355.12ms
+step:1555/1660 train_time:552203ms step_avg:355.11ms
+step:1556/1660 train_time:552570ms step_avg:355.12ms
+step:1557/1660 train_time:552902ms step_avg:355.11ms
+step:1558/1660 train_time:553257ms step_avg:355.11ms
+step:1559/1660 train_time:553620ms step_avg:355.11ms
+step:1560/1660 train_time:553971ms step_avg:355.11ms
+step:1561/1660 train_time:554339ms step_avg:355.12ms
+step:1562/1660 train_time:554679ms step_avg:355.11ms
+step:1563/1660 train_time:555031ms step_avg:355.11ms
+step:1564/1660 train_time:555394ms step_avg:355.11ms
+step:1565/1660 train_time:555755ms step_avg:355.12ms
+step:1566/1660 train_time:556109ms step_avg:355.11ms
+step:1567/1660 train_time:556464ms step_avg:355.11ms
+step:1568/1660 train_time:556818ms step_avg:355.11ms
+step:1569/1660 train_time:557169ms step_avg:355.11ms
+step:1570/1660 train_time:557526ms step_avg:355.11ms
+step:1571/1660 train_time:557887ms step_avg:355.12ms
+step:1572/1660 train_time:558247ms step_avg:355.12ms
+step:1573/1660 train_time:558615ms step_avg:355.13ms
+step:1574/1660 train_time:558951ms step_avg:355.12ms
+step:1575/1660 train_time:559318ms step_avg:355.12ms
+step:1576/1660 train_time:559674ms step_avg:355.12ms
+step:1577/1660 train_time:560013ms step_avg:355.11ms
+step:1578/1660 train_time:560374ms step_avg:355.12ms
+step:1579/1660 train_time:560728ms step_avg:355.12ms
+step:1580/1660 train_time:561080ms step_avg:355.11ms
+step:1581/1660 train_time:561449ms step_avg:355.12ms
+step:1582/1660 train_time:561801ms step_avg:355.12ms
+step:1583/1660 train_time:562147ms step_avg:355.12ms
+step:1584/1660 train_time:562502ms step_avg:355.11ms
+step:1585/1660 train_time:562860ms step_avg:355.12ms
+step:1586/1660 train_time:563208ms step_avg:355.11ms
+step:1587/1660 train_time:563566ms step_avg:355.11ms
+step:1588/1660 train_time:563923ms step_avg:355.11ms
+step:1589/1660 train_time:564276ms step_avg:355.11ms
+step:1590/1660 train_time:564631ms step_avg:355.11ms
+step:1591/1660 train_time:564997ms step_avg:355.12ms
+step:1592/1660 train_time:565340ms step_avg:355.11ms
+step:1593/1660 train_time:565702ms step_avg:355.12ms
+step:1594/1660 train_time:566054ms step_avg:355.12ms
+step:1595/1660 train_time:566409ms step_avg:355.12ms
+step:1596/1660 train_time:566760ms step_avg:355.11ms
+step:1597/1660 train_time:567119ms step_avg:355.12ms
+step:1598/1660 train_time:567472ms step_avg:355.11ms
+step:1599/1660 train_time:567827ms step_avg:355.11ms
+step:1600/1660 train_time:568184ms step_avg:355.12ms
+step:1601/1660 train_time:568545ms step_avg:355.12ms
+step:1602/1660 train_time:568896ms step_avg:355.12ms
+step:1603/1660 train_time:569259ms step_avg:355.12ms
+step:1604/1660 train_time:569611ms step_avg:355.12ms
+step:1605/1660 train_time:569967ms step_avg:355.12ms
+step:1606/1660 train_time:570323ms step_avg:355.12ms
+step:1607/1660 train_time:570686ms step_avg:355.13ms
+step:1608/1660 train_time:571034ms step_avg:355.12ms
+step:1609/1660 train_time:571388ms step_avg:355.12ms
+step:1610/1660 train_time:571761ms step_avg:355.13ms
+step:1611/1660 train_time:572108ms step_avg:355.13ms
+step:1612/1660 train_time:572456ms step_avg:355.12ms
+step:1613/1660 train_time:572812ms step_avg:355.12ms
+step:1614/1660 train_time:573168ms step_avg:355.12ms
+step:1615/1660 train_time:573521ms step_avg:355.12ms
+step:1616/1660 train_time:573894ms step_avg:355.13ms
+step:1617/1660 train_time:574248ms step_avg:355.13ms
+step:1618/1660 train_time:574599ms step_avg:355.13ms
+step:1619/1660 train_time:574954ms step_avg:355.13ms
+step:1620/1660 train_time:575309ms step_avg:355.13ms
+step:1621/1660 train_time:575665ms step_avg:355.13ms
+step:1622/1660 train_time:576021ms step_avg:355.13ms
+step:1623/1660 train_time:576378ms step_avg:355.13ms
+step:1624/1660 train_time:576734ms step_avg:355.13ms
+step:1625/1660 train_time:577082ms step_avg:355.13ms
+step:1625/1660 val_loss:3.2806 train_time:577376ms step_avg:355.31ms
+step:1626/1660 train_time:577655ms step_avg:355.26ms
+step:1627/1660 train_time:577929ms step_avg:355.21ms
+step:1628/1660 train_time:578287ms step_avg:355.21ms
+step:1629/1660 train_time:578640ms step_avg:355.21ms
+step:1630/1660 train_time:579006ms step_avg:355.22ms
+step:1631/1660 train_time:579350ms step_avg:355.21ms
+step:1632/1660 train_time:579715ms step_avg:355.22ms
+step:1633/1660 train_time:580062ms step_avg:355.21ms
+step:1634/1660 train_time:580416ms step_avg:355.21ms
+step:1635/1660 train_time:580768ms step_avg:355.21ms
+step:1636/1660 train_time:581128ms step_avg:355.21ms
+step:1637/1660 train_time:581481ms step_avg:355.21ms
+step:1638/1660 train_time:581837ms step_avg:355.21ms
+step:1639/1660 train_time:582195ms step_avg:355.21ms
+step:1640/1660 train_time:582552ms step_avg:355.21ms
+step:1641/1660 train_time:582907ms step_avg:355.21ms
+step:1642/1660 train_time:583259ms step_avg:355.21ms
+step:1643/1660 train_time:583628ms step_avg:355.22ms
+step:1644/1660 train_time:583978ms step_avg:355.22ms
+step:1645/1660 train_time:584327ms step_avg:355.21ms
+step:1646/1660 train_time:584681ms step_avg:355.21ms
+step:1647/1660 train_time:585037ms step_avg:355.21ms
+step:1648/1660 train_time:585400ms step_avg:355.22ms
+step:1649/1660 train_time:585747ms step_avg:355.21ms
+step:1650/1660 train_time:586115ms step_avg:355.22ms
+step:1651/1660 train_time:586460ms step_avg:355.22ms
+step:1652/1660 train_time:586816ms step_avg:355.22ms
+step:1653/1660 train_time:587184ms step_avg:355.22ms
+step:1654/1660 train_time:587525ms step_avg:355.21ms
+step:1655/1660 train_time:587878ms step_avg:355.21ms
+step:1656/1660 train_time:588236ms step_avg:355.22ms
+step:1657/1660 train_time:588592ms step_avg:355.22ms
+step:1658/1660 train_time:588952ms step_avg:355.22ms
+step:1659/1660 train_time:589308ms step_avg:355.22ms
+step:1660/1660 train_time:589667ms step_avg:355.22ms
+step:1660/1660 val_loss:3.2726 train_time:589955ms step_avg:355.39ms
+peak memory allocated: 32693 MiB reserved: 35362 MiB
+total training time: 589.96s (589955ms)
+EXIT_STATUS=0
