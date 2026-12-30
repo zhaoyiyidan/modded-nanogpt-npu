@@ -1,0 +1,1 @@
+dual2+norm+qk+shift+ce+res+pipe+gate+pad+actpipe+qrot+fork+splitw+nzsss+qpack+mlin+mlnz+avfront+avgate+mlpre+avrr+avmixed+mlred+avsmear+h4+fa4pack+mljoin+hs+avembed+avlarge+mlwave+mll1+avadam+avrows+rowtwo+fa4early+fastio+hproj+aq5+h6mid+slab+h7+rr5+ml6+aq6+ml8+hp7+joined10+ml9up+sum12+qr16+ar20+val14+fa27+fa27split+ml34+h33+val25+joint38+gate39+gshort+ml40+ml46+h43
