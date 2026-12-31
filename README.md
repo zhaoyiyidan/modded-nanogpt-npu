@@ -127,6 +127,7 @@ the corresponding direct ports.
 49 | 4.63 minutes | 49 | **[optimized]** Partial key offset. | [log](records/track_1_short_npu/record_049_partial_key_offset_optimized/logs/original_full_27252.log)
 50 | 4.28 minutes | 50 | **[optimized]** Cautious WD Adam: fused RMSNorm/rotary, custom Ascend C fused softcap CE, buffer reuse, bfloat16 weights, 2090-step schedule. | [log](records/track_1_short_npu/record_050_cautious_wd_adam_optimized/logs/805dac24-e75d-46d7-bf96-050f7077946c.txt)
 51 | 4.12 minutes | 50+ | **[optimized]** Sharded FP32 master weights/moments + 1-line Polar Express top-SV damping (`PE_5 - 0.55*X_0`), 2030-step schedule (6-run unfixed mean `val_loss=3.2769`, `p=0.0031 < 0.01`). | [log](records/track_1_short_npu/record_051_fp32_master_spectral_normuon_optimized/logs/94971440-de66-4659-a753-32f7a5c1b86e.txt)
+52 | 2.73 minutes | 50 | **[optimized]** AIC/AIV co-execution for QKV and MLP, L1 weight reuse, and stream overlap between LM head projection and softcap CE. | [log](records/track_1_short_npu/record_052_aic_aiv_overlap_optimized/logs/record_052.train.log)
 
 ---
 
